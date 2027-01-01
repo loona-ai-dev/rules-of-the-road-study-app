@@ -24,10 +24,15 @@ struct Question: Codable, Identifiable, Hashable {
 
     var diagramNumbers: [Int] {
         guard !diag.isEmpty else { return [] }
-        // Parse "DIAGRAM 23" or "DIAGRAM 47 AND 48" or "DIAGRAM 47 AND DIAGRAM 48"
-        let numbers = diag.components(separatedBy: .whitespaces)
-            .compactMap { Int($0) }
-        return numbers
+        // Match the web parser: pull every digit run so "DIAGRAMS60,75,46,70"
+        // and "DIAGRAMS 46, 54, 60" both resolve.
+        let pattern = try? NSRegularExpression(pattern: #"\d+"#)
+        let range = NSRange(diag.startIndex..<diag.endIndex, in: diag)
+        let matches = pattern?.matches(in: diag, range: range) ?? []
+        return matches.compactMap { match in
+            guard let swiftRange = Range(match.range, in: diag) else { return nil }
+            return Int(diag[swiftRange])
+        }
     }
 
     var hasDiagram: Bool { !diag.isEmpty }
@@ -173,6 +178,7 @@ struct UserProgress: Codable {
 
     // Question of the Day tracking
     var qotdHistory: [String: Int] = [:]   // "YYYY-MM-DD" -> questionId
+    var qotdCompleted: [String: Bool] = [:]  // "YYYY-MM-DD" -> answered today
 
     // Session stats
     var totalStudied: Int = 0
@@ -223,6 +229,27 @@ struct UserProgress: Codable {
 
     var studiedCount: Int {
         answered.count
+    }
+
+    enum CodingKeys: String, CodingKey {
+        case answered, bookmarked, srStates, qotdHistory, qotdCompleted
+        case totalStudied, quizCount, quizPassed, studyStreak, lastStudyDate
+    }
+
+    init() {}
+
+    init(from decoder: Decoder) throws {
+        let container = try decoder.container(keyedBy: CodingKeys.self)
+        answered = try container.decodeIfPresent([Int: [AnswerRecord]].self, forKey: .answered) ?? [:]
+        bookmarked = try container.decodeIfPresent(Set<Int>.self, forKey: .bookmarked) ?? []
+        srStates = try container.decodeIfPresent([Int: SRState].self, forKey: .srStates) ?? [:]
+        qotdHistory = try container.decodeIfPresent([String: Int].self, forKey: .qotdHistory) ?? [:]
+        qotdCompleted = try container.decodeIfPresent([String: Bool].self, forKey: .qotdCompleted) ?? [:]
+        totalStudied = try container.decodeIfPresent(Int.self, forKey: .totalStudied) ?? 0
+        quizCount = try container.decodeIfPresent(Int.self, forKey: .quizCount) ?? 0
+        quizPassed = try container.decodeIfPresent(Int.self, forKey: .quizPassed) ?? 0
+        studyStreak = try container.decodeIfPresent(Int.self, forKey: .studyStreak) ?? 0
+        lastStudyDate = try container.decodeIfPresent(Date.self, forKey: .lastStudyDate)
     }
 }
 

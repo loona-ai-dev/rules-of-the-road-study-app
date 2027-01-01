@@ -3,6 +3,7 @@ import SwiftUI
 struct HomeView: View {
     @EnvironmentObject var appState: AppState
     @EnvironmentObject var dataManager: DataManager
+    @Binding var selectedTab: AppTab
     @State private var showQOTD = false
 
     var body: some View {
@@ -196,32 +197,37 @@ struct HomeView: View {
                     title: "Continue Study",
                     subtitle: studySubtitle,
                     icon: "book.fill",
-                    color: .seaGreen,
-                    tab: .study
-                )
+                    color: .seaGreen
+                ) {
+                    selectedTab = .study
+                }
                 QuickActionCard(
                     title: "Take Quiz",
                     subtitle: "50 question exam",
                     icon: "checkmark.seal.fill",
-                    color: .gold,
-                    tab: .quiz
-                )
+                    color: .gold
+                ) {
+                    selectedTab = .quiz
+                }
                 if appState.missedCount > 0 {
                     QuickActionCard(
                         title: "Drill Missed",
                         subtitle: "\(appState.missedCount) to review",
                         icon: "arrow.clockwise.circle.fill",
-                        color: .portRed,
-                        tab: .study
-                    )
+                        color: .portRed
+                    ) {
+                        appState.drillMissed()
+                        selectedTab = .study
+                    }
                 }
                 QuickActionCard(
                     title: "Browse Diagrams",
                     subtitle: "87 navigation charts",
                     icon: "photo.stack.fill",
-                    color: Color(hex: "5b7dbf"),
-                    tab: .diagrams
-                )
+                    color: Color(hex: "5b7dbf")
+                ) {
+                    selectedTab = .diagrams
+                }
             }
         }
     }
@@ -312,13 +318,10 @@ struct QuickActionCard: View {
     let subtitle: String
     let icon: String
     let color: Color
-    let tab: AppTab
+    let action: () -> Void
 
     var body: some View {
-        NavigationLink {
-            // Navigate to appropriate tab view inline
-            EmptyView()
-        } label: {
+        Button(action: action) {
             HStack(spacing: 12) {
                 ZStack {
                     RoundedRectangle(cornerRadius: 10, style: .continuous)

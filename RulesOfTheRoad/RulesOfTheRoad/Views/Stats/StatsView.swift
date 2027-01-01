@@ -3,6 +3,7 @@ import SwiftUI
 struct StatsView: View {
     @EnvironmentObject var appState: AppState
     @EnvironmentObject var dataManager: DataManager
+    @Binding var selectedTab: AppTab
     @State private var showResetAlert = false
     @State private var showMissedDrillConfirm = false
 
@@ -245,6 +246,7 @@ struct StatsView: View {
             // Drill button
             Button {
                 appState.drillMissed()
+                selectedTab = .study
             } label: {
                 HStack(spacing: 10) {
                     Image(systemName: "arrow.clockwise.circle.fill")

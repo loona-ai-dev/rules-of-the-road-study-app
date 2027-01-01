@@ -25,12 +25,15 @@ struct StudyView: View {
             .toolbar { toolbarContent }
         }
         .onChange(of: appState.studyIndex) {
-            selectedAnswer = nil
+            selectedAnswer = restoredSelection()
             showRuleRef = false
         }
         .onChange(of: appState.studyFilter) {
-            selectedAnswer = nil
+            selectedAnswer = restoredSelection()
             showRuleRef = false
+        }
+        .onAppear {
+            selectedAnswer = restoredSelection()
         }
     }
 
@@ -291,5 +294,10 @@ struct StudyView: View {
                 .font(RORFont.label)
                 .foregroundColor(.white.opacity(0.4))
         }
+    }
+
+    private func restoredSelection() -> String? {
+        guard appState.isCurrentStudyAnswered else { return nil }
+        return appState.currentStudyAnswer?.yours
     }
 }
