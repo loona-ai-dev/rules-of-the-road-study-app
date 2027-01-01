@@ -132,17 +132,23 @@ struct SpacedRepetition {
         // Priority: missed → unseen → deterministic random
         let missed = questions.filter { progress.isMissed($0.id) }
         if !missed.isEmpty {
-            let seed = QOTD.questionId(from: missed)
-            return missed.first { $0.id == seed } ?? missed.first
+            return pick(from: missed)
         }
 
         let unseen = questions.filter { !progress.hasAnswered($0.id) }
         if !unseen.isEmpty {
-            let seed = QOTD.questionId(from: unseen)
-            return unseen.first { $0.id == seed } ?? unseen.first
+            return pick(from: unseen)
         }
 
-        let id = QOTD.questionId(from: questions)
-        return questions.first { $0.id == id }
+        return pick(from: questions)
+    }
+
+    /// Same seed and pool indexing as the web app: 1-based month, then seed % pool size.
+    static func pick(from pool: [Question], date: Date = Date()) -> Question? {
+        guard !pool.isEmpty else { return nil }
+        let cal = Calendar.current
+        let components = cal.dateComponents([.year, .month, .day], from: date)
+        let seed = (components.year ?? 2025) * 10000 + (components.month ?? 1) * 100 + (components.day ?? 1)
+        return pool[seed % pool.count]
     }
 }

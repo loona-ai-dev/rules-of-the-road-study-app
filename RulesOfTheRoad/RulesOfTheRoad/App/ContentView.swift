@@ -42,7 +42,7 @@ struct MainTabView: View {
     var body: some View {
         TabView(selection: $selectedTab) {
 
-            HomeView()
+            HomeView(selectedTab: $selectedTab)
                 .tabItem {
                     Label("Home", systemImage: "house.fill")
                 }
@@ -66,7 +66,7 @@ struct MainTabView: View {
                 }
                 .tag(AppTab.diagrams)
 
-            StatsView()
+            StatsView(selectedTab: $selectedTab)
                 .tabItem {
                     Label("Stats", systemImage: "chart.bar.fill")
                 }

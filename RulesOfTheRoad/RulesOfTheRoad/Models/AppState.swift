@@ -35,6 +35,7 @@ final class AppState: ObservableObject {
     // MARK: - QOTD
     @Published var qotdQuestion: Question?
     @Published var qotdAnswered: Bool = false
+    @Published var studySessionAnswered: Set<Int> = []
 
     private var saveTask: Task<Void, Never>?
     private let persistence = PersistenceManager.shared
@@ -71,6 +72,7 @@ final class AppState: ObservableObject {
             progress: progress
         )
         studyIndex = 0
+        studySessionAnswered = []
     }
 
     var currentStudyQuestion: Question? {
@@ -84,7 +86,13 @@ final class AppState: ObservableObject {
     }
 
     var isCurrentStudyAnswered: Bool {
-        currentStudyAnswer != nil
+        guard let q = currentStudyQuestion else { return false }
+        if studySessionAnswered.contains(q.id) { return true }
+        // Previously correct answers stay locked. Missed items stay open for a new attempt.
+        if let answer = currentStudyAnswer, answer.right, studyFilter != .missed {
+            return true
+        }
+        return false
     }
 
     func answerStudy(choice: String) {
@@ -92,6 +100,7 @@ final class AppState: ObservableObject {
               !isCurrentStudyAnswered else { return }
 
         progress.recordAnswer(questionId: q.id, yours: choice, correct: q.ans)
+        studySessionAnswered.insert(q.id)
 
         // Update SR
         var srState = progress.srStates[q.id] ?? SRState.initial()
@@ -186,15 +195,24 @@ final class AppState: ObservableObject {
     func loadQOTD() {
         let questions = dataManager.questions
         guard !questions.isEmpty else { return }
-        qotdQuestion = SpacedRepetition.questionOfTheDay(from: questions, progress: progress)
         let dateKey = QOTD.dateKey()
-        qotdAnswered = progress.qotdHistory[dateKey] != nil
+
+        if let id = progress.qotdHistory[dateKey],
+           let saved = questions.first(where: { $0.id == id }) {
+            qotdQuestion = saved
+        } else if let picked = SpacedRepetition.questionOfTheDay(from: questions, progress: progress) {
+            qotdQuestion = picked
+            progress.qotdHistory[dateKey] = picked.id
+        }
+
+        qotdAnswered = progress.qotdCompleted[dateKey] == true
     }
 
     func answerQOTD(choice: String) {
-        guard let q = qotdQuestion else { return }
+        guard let q = qotdQuestion, !qotdAnswered else { return }
         let dateKey = QOTD.dateKey()
         progress.qotdHistory[dateKey] = q.id
+        progress.qotdCompleted[dateKey] = true
         progress.recordAnswer(questionId: q.id, yours: choice, correct: q.ans)
         var srState = progress.srStates[q.id] ?? SRState.initial()
         srState = SpacedRepetition.updateState(srState, correct: choice == q.ans)

@@ -1,0 +1,3716 @@
+{
+  "note": "Reviewed duplicate-stem groups. Conflict groups have different correct-answer text. Same-key groups share the correct-answer text.",
+  "conflict_groups": [
+    {
+      "ids": [
+        13,
+        133
+      ],
+      "stem": "INLAND ONLY Yellow lights are NOT used to identify __________.",
+      "keys": [
+        {
+          "id": 13,
+          "ans": "C",
+          "correct": "law enforcement vessels",
+          "diag": ""
+        },
+        {
+          "id": 133,
+          "ans": "D",
+          "correct": "a seaplane on the water",
+          "diag": ""
+        }
+      ],
+      "status": "legitimate",
+      "found": "Same stem, different options. Q13 C law-enforcement vessels is right because Annex V §88.05 uses a flashing blue light, not yellow. Q133 D seaplane is right because Rule 31/23 do not identify a seaplane with yellow lights. Yellow is used for pushing ahead (Rule 24), dredge pipelines (Rule 27(d) Inland), and purse seiners (Rule 26).",
+      "changed": "No change",
+      "citation": "Annex V §88.05; Rule 24; Rule 27(d) Inland; Rule 26"
+    },
+    {
+      "ids": [
+        16,
+        69
+      ],
+      "stem": "INLAND ONLY For the purpose of the Inland Navigation Rules, the term \"Inland Waters\" includes __________.",
+      "keys": [
+        {
+          "id": 16,
+          "ans": "D",
+          "correct": "All of the above",
+          "diag": ""
+        },
+        {
+          "id": 69,
+          "ans": "A",
+          "correct": "the Western Rivers, extending to the COLREGS demarcation line",
+          "diag": ""
+        }
+      ],
+      "status": "legitimate",
+      "found": "Different option sets. Inland Waters includes Western Rivers, Great Lakes on the US side, and waters shoreward of the demarcation lines (Rule 3(n)(o)(q)). Q16 D All of the above and Q69 A Western Rivers extending to the demarcation line are both correct for their options.",
+      "changed": "No change",
+      "citation": "Rule 3(n), 3(o), 3(q)"
+    },
+    {
+      "ids": [
+        19,
+        130
+      ],
+      "stem": "INLAND ONLY A power-driven vessel operating in a narrow channel with a following current on the Great Lakes or Western Rivers is meeting an upbound vessel.  Which statement is TRUE?",
+      "keys": [
+        {
+          "id": 19,
+          "ans": "D",
+          "correct": "All of the above",
+          "diag": ""
+        },
+        {
+          "id": 130,
+          "ans": "A",
+          "correct": "The downbound vessel has the right of way.",
+          "diag": ""
+        }
+      ],
+      "status": "legitimate",
+      "found": "Downbound power-driven vessel with a following current has right-of-way, proposes passage, and initiates signals (Rule 9(a)(ii) Inland / Rule 14(d)). Q19 D and Q130 A match those duties.",
+      "changed": "No change",
+      "citation": "Rule 9(a)(ii) Inland; Rule 14(d) Inland"
+    },
+    {
+      "ids": [
+        27,
+        38
+      ],
+      "stem": "INLAND ONLY Your vessel is meeting another vessel head-on.  To comply with the rules, you should exchange __________.",
+      "keys": [
+        {
+          "id": 27,
+          "ans": "B",
+          "correct": "one short blast, alter course to starboard, and pass port to port",
+          "diag": ""
+        },
+        {
+          "id": 38,
+          "ans": "C",
+          "correct": "one short blast, alter course to the right, and pass port to port",
+          "diag": ""
+        }
+      ],
+      "status": "legitimate",
+      "found": "Inland head-on meeting: one short blast means leave you on my port side; alter to starboard and pass port to port (Rule 34(a) Inland, Rule 14(a)). Both keys say that with different wording.",
+      "changed": "No change",
+      "citation": "Rule 14(a); Rule 34(a) Inland"
+    },
+    {
+      "ids": [
+        62,
+        131
+      ],
+      "stem": "INLAND ONLY Which is TRUE of a vessel downbound with a following current when meeting an upbound vessel on the Western Rivers?",
+      "keys": [
+        {
+          "id": 62,
+          "ans": "A",
+          "correct": "She has the right-of-way only if she is a power-driven vessel.",
+          "diag": ""
+        },
+        {
+          "id": 131,
+          "ans": "B",
+          "correct": "She has the right-of-way only if she is power-driven.",
+          "diag": ""
+        }
+      ],
+      "status": "wording",
+      "found": "Same rule, nearly identical correct text. Downbound vessel has right-of-way only if power-driven (Rule 9(a)(ii) Inland).",
+      "changed": "No change",
+      "citation": "Rule 9(a)(ii) Inland"
+    },
+    {
+      "ids": [
+        154,
+        155,
+        156,
+        157
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND  The lights shown are exhibited by a vessel __________.",
+      "keys": [
+        {
+          "id": 154,
+          "ans": "C",
+          "correct": "not under command",
+          "diag": "DIAGRAM 49"
+        },
+        {
+          "id": 155,
+          "ans": "B",
+          "correct": "not under command",
+          "diag": "DIAGRAM 49"
+        },
+        {
+          "id": 156,
+          "ans": "D",
+          "correct": "vessel not under command",
+          "diag": "DIAGRAM 49"
+        },
+        {
+          "id": 157,
+          "ans": "A",
+          "correct": "vessel not under command",
+          "diag": "DIAGRAM 49"
+        }
+      ],
+      "status": "legitimate",
+      "found": "Diagram 49 shows two all-round red lights and a sidelight: NUC making way (Rule 27(a)). Each item keys NUC with different distractors. Rule tags corrected from Rule 26 to Rule 27.",
+      "changed": "Retagged Rule 27",
+      "citation": "Rule 27(a); Diagram 49"
+    },
+    {
+      "ids": [
+        171,
+        172
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND  You see the display of lights shown.  This could indicate a __________.",
+      "keys": [
+        {
+          "id": 171,
+          "ans": "A",
+          "correct": "40-meter tug with tow exceeding 200 meters",
+          "diag": "DIAGRAM 64"
+        },
+        {
+          "id": 172,
+          "ans": "C",
+          "correct": "55-meter tug towing astern, length of tow exceeds 200 meters",
+          "diag": "DIAGRAM 64"
+        }
+      ],
+      "status": "fixed",
+      "found": "Diagram 64 shows three masthead lights in a vertical line plus sidelights. Rule 24(a)(i) requires three masthead lights when the tow exceeds 200 m. Q171 A is correct. Q172 had keyed D (tow 150 m), which would show only two masthead lights. Option C (tow exceeds 200 m) matches the diagram.",
+      "changed": "Changed Q172 key from D to C",
+      "citation": "Rule 24(a)(i); Diagram 64"
+    },
+    {
+      "ids": [
+        178,
+        179
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND  You see the display of lights shown.  It could be a __________.",
+      "keys": [
+        {
+          "id": 178,
+          "ans": "D",
+          "correct": "fishing vessel with outlying gear more than 150 meters",
+          "diag": "DIAGRAM 54"
+        },
+        {
+          "id": 179,
+          "ans": "C",
+          "correct": "fishing vessel making way",
+          "diag": "DIAGRAM 54"
+        }
+      ],
+      "status": "flagged",
+      "found": "Diagram 54 shows red over white over white, no sidelights. That can be read as fishing other than trawling with outlying gear >150 m (extra all-round white) or as a fishing vessel whose second white is a sternlight. Q178 D and Q179 C can both be defended; I did not change either key.",
+      "changed": "No change; flagged",
+      "citation": "Rule 26(c); Diagram 54"
+    },
+    {
+      "ids": [
+        183,
+        184
+      ],
+      "stem": "INLAND ONLY  At night, you see the lights shown.  They are shown on a __________.",
+      "keys": [
+        {
+          "id": 183,
+          "ans": "C",
+          "correct": "tug pushing a barge ahead",
+          "diag": "DIAGRAM 75"
+        },
+        {
+          "id": 184,
+          "ans": "D",
+          "correct": "stern of a tug pushing ahead",
+          "diag": "DIAGRAM 75"
+        }
+      ],
+      "status": "legitimate",
+      "found": "Diagram 75 shows two yellow lights in a vertical line: stern of a tug pushing ahead on Western Rivers / specified waters (Rule 24(j) Inland). Both keys describe that display.",
+      "changed": "No change",
+      "citation": "Rule 24(j) Inland; Diagram 75"
+    },
+    {
+      "ids": [
+        209,
+        210,
+        211,
+        212
+      ],
+      "stem": "INLAND ONLY A barge more than 50 meters long, at anchor in a \"special anchorage area designated by the Secretary\", is required to show how many white anchor lights?",
+      "keys": [
+        {
+          "id": 209,
+          "ans": "D",
+          "correct": "2",
+          "diag": ""
+        },
+        {
+          "id": 210,
+          "ans": "A",
+          "correct": "Two",
+          "diag": ""
+        },
+        {
+          "id": 211,
+          "ans": "B",
+          "correct": "Two",
+          "diag": ""
+        },
+        {
+          "id": 212,
+          "ans": "D",
+          "correct": "Two",
+          "diag": ""
+        }
+      ],
+      "status": "wording",
+      "found": "Special-anchorage exemption is only for a vessel less than 20 m (Rule 30(g) Inland). A barge over 50 m still shows two white anchor lights (Rule 30(a)). Keys are 2 / Two.",
+      "changed": "No change",
+      "citation": "Rule 30(a); Rule 30(g) Inland"
+    },
+    {
+      "ids": [
+        217,
+        218
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND  Vessel \"A\" is overtaking vessel \"B\" as shown.  Vessel \"B\" is the __________.",
+      "keys": [
+        {
+          "id": 217,
+          "ans": "A",
+          "correct": "stand-on vessel",
+          "diag": "DIAGRAM 17"
+        },
+        {
+          "id": 218,
+          "ans": "B",
+          "correct": "vessel being overtaken",
+          "diag": "DIAGRAM 17"
+        }
+      ],
+      "status": "legitimate",
+      "found": "Diagram 17 is an overtaking situation. Vessel B is the vessel being overtaken and the stand-on vessel (Rule 13). Different option wording.",
+      "changed": "No change",
+      "citation": "Rule 13; Diagram 17"
+    },
+    {
+      "ids": [
+        226,
+        228,
+        245,
+        345
+      ],
+      "stem": "INLAND ONLY  Vessels \"A\" and \"B\" are meeting on a river as shown and will pass 1/4 mile apart.  Which statement is TRUE?",
+      "keys": [
+        {
+          "id": 226,
+          "ans": "D",
+          "correct": "The vessels may reach agreement by radiotelephone and sound no whistle signal.",
+          "diag": "DIAGRAM 29"
+        },
+        {
+          "id": 228,
+          "ans": "C",
+          "correct": "If a passing agreement is reached by radiotelephone, whistle signals are optional, and the vessels should pass starboard to starboard as agreed.",
+          "diag": "DIAGRAM 29"
+        },
+        {
+          "id": 245,
+          "ans": "B",
+          "correct": "If a passing agreement is reached by radiotelephone, whistle signals are optional.",
+          "diag": "DIAGRAM 41"
+        },
+        {
+          "id": 345,
+          "ans": "C",
+          "correct": "If a passing agreement is reached by radiotelephone whistle signals are optional.",
+          "diag": "DIAGRAM 29"
+        }
+      ],
+      "status": "legitimate",
+      "found": "Inland Rule 34(h): vessels that reach a passing agreement by radiotelephone are not obliged to sound whistle signals. Q245 uses Diagram 41; the others use Diagram 29. Keys agree in substance.",
+      "changed": "No change",
+      "citation": "Rule 34(h) Inland; Diagrams 29 and 41"
+    },
+    {
+      "ids": [
+        230,
+        232
+      ],
+      "stem": "INTERNATIONAL ONLY  You are on vessel \"A\" as shown.  Vessel \"B\" sounds two short blasts.  You should __________.",
+      "keys": [
+        {
+          "id": 230,
+          "ans": "B",
+          "correct": "not answer the whistle signal from vessel \"B\"",
+          "diag": "DIAGRAM 32"
+        },
+        {
+          "id": 232,
+          "ans": "C",
+          "correct": "maintain course and speed",
+          "diag": "DIAGRAM 32"
+        }
+      ],
+      "status": "legitimate",
+      "found": "Diagram 32 is open-water overtaking. International two short blasts means altering to port and is not a signal that must be answered. The overtaken vessel keeps course and speed (Rule 13, Rule 17, Rule 34(a) International). Both keys are true for their option sets.",
+      "changed": "No change",
+      "citation": "Rule 13; Rule 17; Rule 34(a) International; Diagram 32"
+    },
+    {
+      "ids": [
+        247,
+        387
+      ],
+      "stem": "INLAND ONLY A vessel engaged in public safety activities may display an alternately flashing red and yellow light.  This special light may be used by a vessel engaged in __________.",
+      "keys": [
+        {
+          "id": 247,
+          "ans": "A",
+          "correct": "search and rescue",
+          "diag": ""
+        },
+        {
+          "id": 387,
+          "ans": "C",
+          "correct": "firefighting",
+          "diag": ""
+        }
+      ],
+      "status": "legitimate",
+      "found": "Annex V §88.07 public-safety light may be used for search and rescue and firefighting. Different option sets.",
+      "changed": "No change",
+      "citation": "Annex V §88.07"
+    },
+    {
+      "ids": [
+        274,
+        275,
+        276,
+        277,
+        278
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND  The display of lights shown could represent a __________.",
+      "keys": [
+        {
+          "id": 274,
+          "ans": "A",
+          "correct": "tug and a barge being towed astern",
+          "diag": "DIAGRAM 48"
+        },
+        {
+          "id": 275,
+          "ans": "D",
+          "correct": "None of the above",
+          "diag": "DIAGRAM 48"
+        },
+        {
+          "id": 276,
+          "ans": "B",
+          "correct": "tug and a barge being towed astern",
+          "diag": "DIAGRAM 48"
+        },
+        {
+          "id": 277,
+          "ans": "C",
+          "correct": "tug and a barge being towed astern",
+          "diag": "DIAGRAM 48"
+        },
+        {
+          "id": 278,
+          "ans": "A",
+          "correct": "tug and a barge being towed astern",
+          "diag": "DIAGRAM 48"
+        }
+      ],
+      "status": "legitimate",
+      "found": "Diagram 48: yellow over white with a second white offset is a tow seen from astern / quarter (towing light over sternlight, Rule 24). Q275 options omit that reading, so None of the above is correct there.",
+      "changed": "No change",
+      "citation": "Rule 24; Diagram 48"
+    },
+    {
+      "ids": [
+        299,
+        300,
+        304,
+        305,
+        307
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND  Diagram \"A\" shows the arc of visibility of a __________.",
+      "keys": [
+        {
+          "id": 299,
+          "ans": "B",
+          "correct": "red sidelight",
+          "diag": "DIAGRAM 23"
+        },
+        {
+          "id": 300,
+          "ans": "C",
+          "correct": "red sidelight",
+          "diag": "DIAGRAM 23"
+        },
+        {
+          "id": 304,
+          "ans": "D",
+          "correct": "None of the above",
+          "diag": "DIAGRAM 23"
+        },
+        {
+          "id": 305,
+          "ans": "A",
+          "correct": "red sidelight",
+          "diag": "DIAGRAM 23"
+        },
+        {
+          "id": 307,
+          "ans": "B",
+          "correct": "red sidelight",
+          "diag": "DIAGRAM 23"
+        }
+      ],
+      "status": "legitimate",
+      "found": "Diagram 23 A is the red sidelight arc. When red sidelight is not an option, None of the above is correct (Q304).",
+      "changed": "No change",
+      "citation": "Rule 21; Diagram 23"
+    },
+    {
+      "ids": [
+        310,
+        311,
+        312,
+        313
+      ],
+      "stem": "INLAND ONLY  Two power-driven vessels are crossing within a half a mile of each other as shown.  Vessel \"A\" sounds one short blast on the whistle.  Vessel \"B\" should sound __________.",
+      "keys": [
+        {
+          "id": 310,
+          "ans": "A",
+          "correct": "one short blast",
+          "diag": "DIAGRAM 42"
+        },
+        {
+          "id": 311,
+          "ans": "B",
+          "correct": "one short blast",
+          "diag": "DIAGRAM 42"
+        },
+        {
+          "id": 312,
+          "ans": "C",
+          "correct": "one short blast",
+          "diag": "DIAGRAM 42"
+        },
+        {
+          "id": 313,
+          "ans": "D",
+          "correct": "None of the above",
+          "diag": "DIAGRAM 42"
+        }
+      ],
+      "status": "legitimate",
+      "found": "Diagram 42 crossing within half a mile. Inland one short blast must be answered with the same signal if in agreement (Rule 34(a)(ii) Inland). Q313 options omit one short blast, so None of the above.",
+      "changed": "No change",
+      "citation": "Rule 34(a) Inland; Diagram 42"
+    },
+    {
+      "ids": [
+        314,
+        315,
+        316,
+        317,
+        318,
+        349
+      ],
+      "stem": "INLAND ONLY  Two power-driven vessels are crossing within a half a mile of each other as shown.  Vessel \"A\" sounds one short blast on the whistle.  This signal means __________.",
+      "keys": [
+        {
+          "id": 314,
+          "ans": "A",
+          "correct": "\"I intend to leave you on my port side\"",
+          "diag": "DIAGRAM 42"
+        },
+        {
+          "id": 315,
+          "ans": "D",
+          "correct": "None of the above",
+          "diag": "DIAGRAM 42"
+        },
+        {
+          "id": 316,
+          "ans": "B",
+          "correct": "\"I intend to leave you on my port side\"",
+          "diag": "DIAGRAM 42"
+        },
+        {
+          "id": 317,
+          "ans": "C",
+          "correct": "\"I intend to leave you on my port side\"",
+          "diag": "DIAGRAM 42"
+        },
+        {
+          "id": 318,
+          "ans": "D",
+          "correct": "None of the above",
+          "diag": "DIAGRAM 42"
+        },
+        {
+          "id": 349,
+          "ans": "B",
+          "correct": "\"I intend to leave you on my port side\"",
+          "diag": "DIAGRAM 42"
+        }
+      ],
+      "status": "legitimate",
+      "found": "Inland one short blast means I intend to leave you on my port side (Rule 34(a)(i) Inland). When that phrase is absent, None of the above.",
+      "changed": "No change",
+      "citation": "Rule 34(a) Inland; Diagram 42"
+    },
+    {
+      "ids": [
+        319,
+        320
+      ],
+      "stem": "INTERNATIONAL ONLY  Two power-driven vessels are crossing within one half mile of each other as shown.  Vessel \"A\" sounds one short blast of the whistle.  Vessel \"B\" should __________.",
+      "keys": [
+        {
+          "id": 319,
+          "ans": "D",
+          "correct": "None of the above",
+          "diag": "DIAGRAM 42"
+        },
+        {
+          "id": 320,
+          "ans": "A",
+          "correct": "maintain course and speed",
+          "diag": "DIAGRAM 42"
+        }
+      ],
+      "status": "legitimate",
+      "found": "International: stand-on vessel maintains course and speed (Rule 17). International signals are not answered as Inland passing signals. Q319 options omit maintain course and speed.",
+      "changed": "No change",
+      "citation": "Rule 17; Rule 34(a) International; Diagram 42"
+    },
+    {
+      "ids": [
+        323,
+        325,
+        326,
+        327,
+        328,
+        329
+      ],
+      "stem": "INTERNATIONAL ONLY  Two power-driven vessels are crossing within one half mile of each other as shown.  Vessel \"A\" sounds one short blast of the whistle.  This signal means __________.",
+      "keys": [
+        {
+          "id": 323,
+          "ans": "A",
+          "correct": "\"I am altering my course to starboard\"",
+          "diag": "DIAGRAM 42"
+        },
+        {
+          "id": 325,
+          "ans": "D",
+          "correct": "None of the above",
+          "diag": "DIAGRAM 42"
+        },
+        {
+          "id": 326,
+          "ans": "B",
+          "correct": "\"I am altering my course to starboard\"",
+          "diag": "DIAGRAM 42"
+        },
+        {
+          "id": 327,
+          "ans": "A",
+          "correct": "\"I am altering my course to starboard\"",
+          "diag": "DIAGRAM 42"
+        },
+        {
+          "id": 328,
+          "ans": "C",
+          "correct": "\"I am altering my course to starboard\"",
+          "diag": "DIAGRAM 42"
+        },
+        {
+          "id": 329,
+          "ans": "D",
+          "correct": "None of the above",
+          "diag": "DIAGRAM 42"
+        }
+      ],
+      "status": "legitimate",
+      "found": "International one short blast means I am altering my course to starboard (Rule 34(a) International). When that phrase is absent, None of the above.",
+      "changed": "No change",
+      "citation": "Rule 34(a) International; Diagram 42"
+    },
+    {
+      "ids": [
+        331,
+        332
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND  Two power-driven vessels are crossing as shown.  Vessel \"A\" sounds one short blast on the whistle.  You are on vessel \"B\" and doubt that sufficient action is being taken by vessel \"A\" to avoid collision.  You should __________.",
+      "keys": [
+        {
+          "id": 331,
+          "ans": "D",
+          "correct": "None of the above",
+          "diag": "DIAGRAM 42"
+        },
+        {
+          "id": 332,
+          "ans": "D",
+          "correct": "sound at least five short and rapid blasts",
+          "diag": "DIAGRAM 42"
+        }
+      ],
+      "status": "legitimate",
+      "found": "If in doubt that sufficient action is being taken, sound at least five short and rapid blasts (Rule 34(d)). Q331 options omit that signal.",
+      "changed": "No change",
+      "citation": "Rule 34(d); Diagram 42"
+    },
+    {
+      "ids": [
+        335,
+        336,
+        337,
+        338
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND  Two power-driven vessels are crossing as shown.  Vessel \"A\" sounds one short blast on the whistle.  Vessel \"B\" is the __________.",
+      "keys": [
+        {
+          "id": 335,
+          "ans": "D",
+          "correct": "None of the above",
+          "diag": "DIAGRAM 42"
+        },
+        {
+          "id": 336,
+          "ans": "C",
+          "correct": "stand-on vessel",
+          "diag": "DIAGRAM 42"
+        },
+        {
+          "id": 337,
+          "ans": "A",
+          "correct": "stand-on vessel",
+          "diag": "DIAGRAM 42"
+        },
+        {
+          "id": 338,
+          "ans": "B",
+          "correct": "stand-on vessel",
+          "diag": "DIAGRAM 42"
+        }
+      ],
+      "status": "legitimate",
+      "found": "Diagram 42: B has A on her starboard side, so B is stand-on (Rule 15). Q335 options omit stand-on.",
+      "changed": "No change",
+      "citation": "Rule 15; Diagram 42"
+    },
+    {
+      "ids": [
+        360,
+        361,
+        362,
+        363,
+        364
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND  You see ONLY the light shown.  This could be a  __________.",
+      "keys": [
+        {
+          "id": 360,
+          "ans": "D",
+          "correct": "sailing vessel",
+          "diag": "DIAGRAM 80"
+        },
+        {
+          "id": 361,
+          "ans": "A",
+          "correct": "sailing vessel",
+          "diag": "DIAGRAM 80"
+        },
+        {
+          "id": 362,
+          "ans": "C",
+          "correct": "sailing vessel",
+          "diag": "DIAGRAM 80"
+        },
+        {
+          "id": 363,
+          "ans": "B",
+          "correct": "sailing vessel",
+          "diag": "DIAGRAM 80"
+        },
+        {
+          "id": 364,
+          "ans": "D",
+          "correct": "vessel under oars",
+          "diag": "DIAGRAM 80"
+        }
+      ],
+      "status": "legitimate",
+      "found": "Diagram 80 is a single green light: starboard sidelight. A sailing vessel or vessel under oars may show sidelights without a masthead light (Rule 25). Both readings fit You see ONLY the light shown.",
+      "changed": "No change",
+      "citation": "Rule 25; Diagram 80"
+    },
+    {
+      "ids": [
+        367,
+        393
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND While underway in fog, you hear a prolonged blast from another vessel.  This signal indicates a __________.",
+      "keys": [
+        {
+          "id": 367,
+          "ans": "C",
+          "correct": "power-driven vessel making way",
+          "diag": ""
+        },
+        {
+          "id": 393,
+          "ans": "C",
+          "correct": "power-driven vessel underway, making way",
+          "diag": ""
+        }
+      ],
+      "status": "wording",
+      "found": "One prolonged blast is a power-driven vessel making way (Rule 35(a)).",
+      "changed": "No change",
+      "citation": "Rule 35(a)"
+    },
+    {
+      "ids": [
+        379,
+        380
+      ],
+      "stem": "INTERNATIONAL ONLY You are on watch and sight a vessel showing a high intensity all-round flashing red light. The light indicates a __________.",
+      "keys": [
+        {
+          "id": 379,
+          "ans": "A",
+          "correct": "WIG craft in flight near the surface",
+          "diag": ""
+        },
+        {
+          "id": 380,
+          "ans": "C",
+          "correct": "WIG craft when taking off and landing",
+          "diag": ""
+        }
+      ],
+      "status": "wording",
+      "found": "WIG craft taking off, landing, and in flight near the surface shows a high-intensity all-round flashing red light (Rule 23(c)).",
+      "changed": "No change",
+      "citation": "Rule 23(c)"
+    },
+    {
+      "ids": [
+        385,
+        530,
+        555,
+        778
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND A vessel displaying the lights shown is __________.",
+      "keys": [
+        {
+          "id": 385,
+          "ans": "A",
+          "correct": "towing astern",
+          "diag": "DIAGRAM 63"
+        },
+        {
+          "id": 530,
+          "ans": "A",
+          "correct": "not under command",
+          "diag": "DIAGRAM 84"
+        },
+        {
+          "id": 555,
+          "ans": "A",
+          "correct": "restricted in her ability to maneuver and not making way",
+          "diag": "DIAGRAM 57"
+        },
+        {
+          "id": 778,
+          "ans": "D",
+          "correct": "aground",
+          "diag": "DIAGRAM 44"
+        }
+      ],
+      "status": "legitimate",
+      "found": "Same generic stem, different diagrams: 63 towing astern, 84 NUC, 57 RAM not making way, 44 aground. Q530 retagged to Rule 27.",
+      "changed": "Retagged Q530 to Rule 27",
+      "citation": "Rules 24, 27, 30; Diagrams 63, 84, 57, 44"
+    },
+    {
+      "ids": [
+        389,
+        991,
+        1162,
+        1164
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND  You hear the fog signal of another vessel forward of your beam.  Risk of collision may exist. You MUST __________.",
+      "keys": [
+        {
+          "id": 389,
+          "ans": "C",
+          "correct": "take all way off, if necessary",
+          "diag": ""
+        },
+        {
+          "id": 991,
+          "ans": "A",
+          "correct": "reduce speed to bare steerageway",
+          "diag": ""
+        },
+        {
+          "id": 1162,
+          "ans": "A",
+          "correct": "take all way off, if necessary",
+          "diag": ""
+        },
+        {
+          "id": 1164,
+          "ans": "B",
+          "correct": "take all way off, if necessary",
+          "diag": ""
+        }
+      ],
+      "status": "legitimate",
+      "found": "Rule 19(e): reduce speed to the minimum at which she can be kept on course, and if necessary take all way off. Q991 keys the first duty; the others key the second. Both phrases are in the rule.",
+      "changed": "No change",
+      "citation": "Rule 19(e)"
+    },
+    {
+      "ids": [
+        404,
+        614,
+        1011
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND A vessel displaying the day-shapes shown is __________.",
+      "keys": [
+        {
+          "id": 404,
+          "ans": "D",
+          "correct": "aground",
+          "diag": "DIAGRAM 11"
+        },
+        {
+          "id": 614,
+          "ans": "A",
+          "correct": "broken down",
+          "diag": "DIAGRAM 7"
+        },
+        {
+          "id": 1011,
+          "ans": "C",
+          "correct": "dredging",
+          "diag": "DIAGRAM 18"
+        }
+      ],
+      "status": "legitimate",
+      "found": "Same generic stem, different day-shape diagrams: 11 aground, 7 NUC/broken down, 18 dredging.",
+      "changed": "No change",
+      "citation": "Rules 27 and 30; Diagrams 11, 7, 18"
+    },
+    {
+      "ids": [
+        414,
+        1111
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND The word \"vessel\", in the Rules, includes __________.",
+      "keys": [
+        {
+          "id": 414,
+          "ans": "D",
+          "correct": "All of the above",
+          "diag": ""
+        },
+        {
+          "id": 1111,
+          "ans": "B",
+          "correct": "nondisplacement craft",
+          "diag": ""
+        }
+      ],
+      "status": "legitimate",
+      "found": "Vessel includes non-displacement craft and seaplanes (Rule 3(a)). Q414 D and Q1111 B are correct for their options. A barge permanently affixed to shore and a drilling unit attached to the OCS are not vessels underway in the usual exam reading of Q1111.",
+      "changed": "No change",
+      "citation": "Rule 3(a)"
+    },
+    {
+      "ids": [
+        423,
+        1113
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND A vessel \"restricted in her ability to maneuver\" is one which __________.",
+      "keys": [
+        {
+          "id": 423,
+          "ans": "A",
+          "correct": "from the nature of her work is unable to maneuver as required by the rules",
+          "diag": ""
+        },
+        {
+          "id": 1113,
+          "ans": "B",
+          "correct": "from the nature of her work is unable to maneuver as required by the Rules",
+          "diag": ""
+        }
+      ],
+      "status": "wording",
+      "found": "RAM means a vessel which from the nature of her work is restricted in her ability to maneuver (Rule 3(g)). Capitalization of Rules is the only key-text difference.",
+      "changed": "No change",
+      "citation": "Rule 3(g)"
+    },
+    {
+      "ids": [
+        458,
+        664
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND While underway in fog, you hear a signal of one prolonged blast followed by three short blasts.  This is the fog signal for a vessel __________.",
+      "keys": [
+        {
+          "id": 458,
+          "ans": "B",
+          "correct": "manned being towed",
+          "diag": ""
+        },
+        {
+          "id": 664,
+          "ans": "B",
+          "correct": "being towed (manned)",
+          "diag": ""
+        }
+      ],
+      "status": "wording",
+      "found": "One prolonged + three short is a manned vessel being towed (Rule 35(e)).",
+      "changed": "No change",
+      "citation": "Rule 35(e)"
+    },
+    {
+      "ids": [
+        470,
+        973
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND An all-round flashing yellow light may be exhibited by a(n) __________.",
+      "keys": [
+        {
+          "id": 470,
+          "ans": "B",
+          "correct": "air cushion vessel in the nondisplacement mode",
+          "diag": ""
+        },
+        {
+          "id": 973,
+          "ans": "D",
+          "correct": "air cushion vessel",
+          "diag": ""
+        }
+      ],
+      "status": "wording",
+      "found": "Air-cushion vessel in non-displacement mode shows an all-round flashing yellow light (Rule 23(b)).",
+      "changed": "No change",
+      "citation": "Rule 23(b)"
+    },
+    {
+      "ids": [
+        499,
+        1102
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND According to the Navigation Rules, you may depart from the Rules when __________.",
+      "keys": [
+        {
+          "id": 499,
+          "ans": "C",
+          "correct": "you are in immediate danger",
+          "diag": ""
+        },
+        {
+          "id": 1102,
+          "ans": "A",
+          "correct": "you do so to avoid immediate danger",
+          "diag": ""
+        }
+      ],
+      "status": "wording",
+      "found": "Departure from the Rules is allowed when necessary to avoid immediate danger (Rule 2(b)). Q499 is tagged Rule 1; the operative text is Rule 2(b).",
+      "changed": "No change",
+      "citation": "Rule 2(b)"
+    },
+    {
+      "ids": [
+        509,
+        898,
+        1031
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND Which statement is TRUE concerning the danger signal?",
+      "keys": [
+        {
+          "id": 509,
+          "ans": "A",
+          "correct": "When any vessel fails to understand the intentions of an approaching vessel she must sound the danger signal.",
+          "diag": ""
+        },
+        {
+          "id": 898,
+          "ans": "D",
+          "correct": "May be supplemented by an appropriate light signal",
+          "diag": ""
+        },
+        {
+          "id": 1031,
+          "ans": "C",
+          "correct": "A vessel in doubt as to the other vessel's intentions must sound the danger signal.",
+          "diag": ""
+        }
+      ],
+      "status": "legitimate",
+      "found": "Danger signal: at least five short and rapid blasts when a vessel fails to understand the other or is in doubt; may be supplemented by light (Rule 34(d)). Different true statements.",
+      "changed": "No change",
+      "citation": "Rule 34(d)"
+    },
+    {
+      "ids": [
+        625,
+        656
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND What is NOT a distress signal?",
+      "keys": [
+        {
+          "id": 625,
+          "ans": "D",
+          "correct": "Basket hanging in the rigging",
+          "diag": ""
+        },
+        {
+          "id": 656,
+          "ans": "C",
+          "correct": "Five or more short rapid blasts on the whistle",
+          "diag": ""
+        }
+      ],
+      "status": "legitimate",
+      "found": "Distress signals are listed in Annex IV. A basket in the rigging is not listed. Five or more short rapid blasts is the danger signal, not a distress signal (Rule 34(d), Rule 37).",
+      "changed": "No change",
+      "citation": "Rule 37; Annex IV; Rule 34(d)"
+    },
+    {
+      "ids": [
+        644,
+        902
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND All of the following are distress signals under the Rules EXCEPT __________.",
+      "keys": [
+        {
+          "id": 644,
+          "ans": "A",
+          "correct": "International Code Signal \"AA\"",
+          "diag": ""
+        },
+        {
+          "id": 902,
+          "ans": "A",
+          "correct": "a green star signal",
+          "diag": ""
+        }
+      ],
+      "status": "legitimate",
+      "found": "Annex IV lists NC, not AA, and red stars/flares, not green stars.",
+      "changed": "No change",
+      "citation": "Annex IV"
+    },
+    {
+      "ids": [
+        688,
+        812
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND Which is NOT a distress signal?",
+      "keys": [
+        {
+          "id": 688,
+          "ans": "B",
+          "correct": "Vertical motion of a white lantern at night",
+          "diag": ""
+        },
+        {
+          "id": 812,
+          "ans": "D",
+          "correct": "The firing of green star rockets or shells",
+          "diag": ""
+        }
+      ],
+      "status": "legitimate",
+      "found": "Vertical motion of a white lantern is not an Annex IV signal. Green star rockets are not distress signals; rockets throwing red stars are.",
+      "changed": "No change",
+      "citation": "Annex IV"
+    },
+    {
+      "ids": [
+        690,
+        1139
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND Which vessel shall NOT impede the passage of a vessel which can safely navigate only within a narrow channel or fairway?",
+      "keys": [
+        {
+          "id": 690,
+          "ans": "D",
+          "correct": "All of the above",
+          "diag": ""
+        },
+        {
+          "id": 1139,
+          "ans": "B",
+          "correct": "A sailing vessel",
+          "diag": ""
+        }
+      ],
+      "status": "legitimate",
+      "found": "Rule 9(b) and 9(c): vessel <20 m, sailing vessel, and fishing vessel shall not impede. Q690 D all of the above; Q1139 B sailing vessel, because dredging and ATON work are RAM, not the 9(b)/(c) classes.",
+      "changed": "No change",
+      "citation": "Rule 9(b), 9(c)"
+    },
+    {
+      "ids": [
+        703,
+        1008
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND At night a vessel displaying the lights shown is __________.",
+      "keys": [
+        {
+          "id": 703,
+          "ans": "B",
+          "correct": "fishing",
+          "diag": "DIAGRAM 82"
+        },
+        {
+          "id": 1008,
+          "ans": "B",
+          "correct": "anchored",
+          "diag": "DIAGRAM 65"
+        }
+      ],
+      "status": "legitimate",
+      "found": "Same stem, different diagrams: 82 fishing, 65 two white lights of a vessel at anchor.",
+      "changed": "No change",
+      "citation": "Rule 26; Rule 30; Diagrams 82 and 65"
+    },
+    {
+      "ids": [
+        745,
+        889
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND Which statement is TRUE concerning risk of collision?",
+      "keys": [
+        {
+          "id": 745,
+          "ans": "D",
+          "correct": "Risk of collision may exist when the compass bearing of an  approaching vessel is changing appreciably.",
+          "diag": ""
+        },
+        {
+          "id": 889,
+          "ans": "B",
+          "correct": "Proper use shall be made of radar equipment to determine risk of collision.",
+          "diag": ""
+        }
+      ],
+      "status": "legitimate",
+      "found": "Rule 7: risk may still exist if bearings change; radar shall be used if fitted and operational. Different true statements.",
+      "changed": "No change",
+      "citation": "Rule 7"
+    },
+    {
+      "ids": [
+        749,
+        835
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND You are in charge of a stand-on vessel in a crossing situation.  The other vessel is 1.5 miles to port.  You believe that risk of collision exists.  You should __________.",
+      "keys": [
+        {
+          "id": 749,
+          "ans": "C",
+          "correct": "take avoiding action only after providing the give-way vessel time to take action, and determining that her action is not appropriate",
+          "diag": ""
+        },
+        {
+          "id": 835,
+          "ans": "C",
+          "correct": "take avoiding action only after giving the give-way vessel  time to take action, and determining that her action is not appropriate",
+          "diag": ""
+        }
+      ],
+      "status": "wording",
+      "found": "Stand-on vessel may act when it becomes apparent the give-way vessel is not taking appropriate action (Rule 17(a)(ii)).",
+      "changed": "No change",
+      "citation": "Rule 17(a)(ii)"
+    },
+    {
+      "ids": [
+        783,
+        947
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND What describes a head-on situation?",
+      "keys": [
+        {
+          "id": 783,
+          "ans": "D",
+          "correct": "Seeing both sidelights  and masthead light(s) of a vessel dead ahead",
+          "diag": ""
+        },
+        {
+          "id": 947,
+          "ans": "D",
+          "correct": "Seeing both sidelights of a vessel directly ahead",
+          "diag": ""
+        }
+      ],
+      "status": "legitimate",
+      "found": "Head-on exists when masthead lights are in line and/or both sidelights are seen ahead (Rule 14(b)). Both keys describe that situation.",
+      "changed": "No change",
+      "citation": "Rule 14(b)"
+    },
+    {
+      "ids": [
+        787,
+        1042
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND You see a red sidelight bearing NW (315°).  That vessel may be heading __________.",
+      "keys": [
+        {
+          "id": 787,
+          "ans": "A",
+          "correct": "south (180°)",
+          "diag": ""
+        },
+        {
+          "id": 1042,
+          "ans": "C",
+          "correct": "southwest (225°)",
+          "diag": ""
+        }
+      ],
+      "status": "legitimate",
+      "found": "Red sidelight bearing 315° means the other vessel is to the northwest. Her red light is visible from ahead to 22.5° abaft her port beam, so she may be heading south or southwest. Each item includes only one of those headings.",
+      "changed": "No change",
+      "citation": "Rule 21(b); geometry of a 112.5° sidelight"
+    },
+    {
+      "ids": [
+        892,
+        1039,
+        1040
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND A vessel may exhibit lights other than those prescribed by the Rules as long as the additional lights __________.",
+      "keys": [
+        {
+          "id": 892,
+          "ans": "A",
+          "correct": "do not interfere with the keeping of a proper look-out",
+          "diag": ""
+        },
+        {
+          "id": 1039,
+          "ans": "C",
+          "correct": "do not impair the visibility or distinctive character of the prescribed lights",
+          "diag": ""
+        },
+        {
+          "id": 1040,
+          "ans": "D",
+          "correct": "All of the above",
+          "diag": ""
+        }
+      ],
+      "status": "legitimate",
+      "found": "Rule 20(b): extra lights must not be mistaken for prescribed lights, impair their visibility or distinctive character, or interfere with look-out. Q1040 all three are listed, so All of the above. The others list one true condition.",
+      "changed": "No change",
+      "citation": "Rule 20(b)"
+    },
+    {
+      "ids": [
+        918,
+        1138
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND A sailing vessel is proceeding  along a narrow channel and can safely navigate ONLY inside  the channel.  The sailing vessel approaches a vessel engaged in fishing.  Which statement is TRUE?",
+      "keys": [
+        {
+          "id": 918,
+          "ans": "A",
+          "correct": "The fishing vessel is directed not to impede the passage of the sailing vessel.",
+          "diag": ""
+        },
+        {
+          "id": 1138,
+          "ans": "B",
+          "correct": "The fishing vessel shall not impede the passage of the sailing vessel.",
+          "diag": ""
+        }
+      ],
+      "status": "wording",
+      "found": "Fishing vessel shall not impede any other vessel navigating within a narrow channel (Rule 9(c)).",
+      "changed": "No change",
+      "citation": "Rule 9(c)"
+    },
+    {
+      "ids": [
+        941,
+        1079
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND You see a vessel displaying ONLY the lights shown.  This could be a __________.",
+      "keys": [
+        {
+          "id": 941,
+          "ans": "A",
+          "correct": "pilot vessel less than 50 meters, underway and NOT engaged  on pilotage duty",
+          "diag": "DIAGRAM 45"
+        },
+        {
+          "id": 1079,
+          "ans": "B",
+          "correct": "pilot vessel on pilotage duty",
+          "diag": "DIAGRAM 45"
+        }
+      ],
+      "status": "fixed",
+      "found": "Diagram 45 shows white over red, the pilot-vessel identity lights (Rule 29(a)). Q1079 had keyed power-driven vessel underway; option B pilot vessel on pilotage duty is the match. Q941 keys a pilot vessel NOT on pilotage duty, which would show ordinary lights, not white over red. None of Q941 A–D matches the diagram, so that key is flagged and left unchanged.",
+      "changed": "Changed Q1079 key from D to B; flagged Q941",
+      "citation": "Rule 29(a), 29(b); Diagram 45"
+    },
+    {
+      "ids": [
+        943,
+        1065,
+        1066,
+        1080
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND At night, a vessel displaying the lights shown is __________.",
+      "keys": [
+        {
+          "id": 943,
+          "ans": "B",
+          "correct": "underway",
+          "diag": "DIAGRAM 52"
+        },
+        {
+          "id": 1065,
+          "ans": "C",
+          "correct": "underway",
+          "diag": "DIAGRAM 52"
+        },
+        {
+          "id": 1066,
+          "ans": "B",
+          "correct": "underway",
+          "diag": "DIAGRAM 52"
+        },
+        {
+          "id": 1080,
+          "ans": "C",
+          "correct": "anchored",
+          "diag": "DIAGRAM 65"
+        }
+      ],
+      "status": "legitimate",
+      "found": "Diagram 52 masthead + sidelights is a power-driven vessel underway. Q1080 uses Diagram 65, two whites at anchor.",
+      "changed": "No change",
+      "citation": "Rule 23; Rule 30; Diagrams 52 and 65"
+    },
+    {
+      "ids": [
+        959,
+        1045
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND A vessel engaged in fishing while at anchor shall sound a fog signal of __________.",
+      "keys": [
+        {
+          "id": 959,
+          "ans": "A",
+          "correct": "one prolonged and two short blasts at two-minute intervals",
+          "diag": ""
+        },
+        {
+          "id": 1045,
+          "ans": "C",
+          "correct": "one prolonged and two short blasts at two minute intervals",
+          "diag": ""
+        }
+      ],
+      "status": "wording",
+      "found": "Fishing vessel at anchor sounds one prolonged + two short (Rule 35(c) and International 35(d)).",
+      "changed": "No change",
+      "citation": "Rule 35(c), 35(d)"
+    },
+    {
+      "ids": [
+        965,
+        976
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND A pilot vessel may continue to  sound an identity signal if she is __________.",
+      "keys": [
+        {
+          "id": 965,
+          "ans": "B",
+          "correct": "at anchor",
+          "diag": ""
+        },
+        {
+          "id": 976,
+          "ans": "A",
+          "correct": "underway, but not making way",
+          "diag": ""
+        }
+      ],
+      "status": "legitimate",
+      "found": "Pilot vessel on duty may sound four short blasts underway, including not making way, and at anchor (Rule 35(k)). Both keys are permitted conditions; each item omits the other.",
+      "changed": "No change",
+      "citation": "Rule 35(k)"
+    },
+    {
+      "ids": [
+        979,
+        1067,
+        1068,
+        1070
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND Which vessel would exhibit sidelights when underway and not making way?",
+      "keys": [
+        {
+          "id": 979,
+          "ans": "A",
+          "correct": "A vessel towing astern",
+          "diag": ""
+        },
+        {
+          "id": 1067,
+          "ans": "D",
+          "correct": "A power-driven vessel",
+          "diag": ""
+        },
+        {
+          "id": 1068,
+          "ans": "C",
+          "correct": "A pilot vessel",
+          "diag": ""
+        },
+        {
+          "id": 1070,
+          "ans": "B",
+          "correct": "A vessel pushing ahead",
+          "diag": ""
+        }
+      ],
+      "status": "legitimate",
+      "found": "Sidelights when underway and not making way: power-driven, towing, pushing, and pilot vessels show sidelights while underway. Fishing, NUC, and dredging show sidelights only when making way (Rules 23, 24, 26, 27, 29).",
+      "changed": "No change",
+      "citation": "Rules 23, 24, 26, 27, 29"
+    },
+    {
+      "ids": [
+        985,
+        1074,
+        1076
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND A vessel displaying the lights shown could be a vessel __________.",
+      "keys": [
+        {
+          "id": 985,
+          "ans": "B",
+          "correct": "underway and laying cable",
+          "diag": "DIAGRAM 56"
+        },
+        {
+          "id": 1074,
+          "ans": "B",
+          "correct": "dredging while underway",
+          "diag": "DIAGRAM 56"
+        },
+        {
+          "id": 1076,
+          "ans": "C",
+          "correct": "underway and engaged in surveying operations",
+          "diag": "DIAGRAM 56"
+        }
+      ],
+      "status": "legitimate",
+      "found": "Diagram 56 red-white-red over a masthead is RAM making way (Rule 27(b)). Cable laying, dredging, and surveying are all RAM work (Rule 3(g)). Could-be keys can all be true.",
+      "changed": "No change",
+      "citation": "Rule 3(g); Rule 27(b); Diagram 56"
+    },
+    {
+      "ids": [
+        1098,
+        1135
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND  A vessel engaged in  mineclearance operations shows special identity lights __________.",
+      "keys": [
+        {
+          "id": 1098,
+          "ans": "B",
+          "correct": "which mean that other vessels should not approach within 1000 meters",
+          "diag": ""
+        },
+        {
+          "id": 1135,
+          "ans": "A",
+          "correct": "in addition to the lights required for a power-driven vessel",
+          "diag": ""
+        }
+      ],
+      "status": "legitimate",
+      "found": "Mineclearance: three all-round green lights in addition to Rule 23 lights; dangerous to approach within 1000 m (Rule 27(f)). Both keys true. Retagged to Rule 27.",
+      "changed": "Retagged Rule 27",
+      "citation": "Rule 27(f)"
+    },
+    {
+      "ids": [
+        1204,
+        1261
+      ],
+      "stem": "INTERNATIONAL ONLY Of the vessels listed, which must keep out of the way of all the others?",
+      "keys": [
+        {
+          "id": 1204,
+          "ans": "C",
+          "correct": "A vessel on pilotage duty",
+          "diag": ""
+        },
+        {
+          "id": 1261,
+          "ans": "C",
+          "correct": "A vessel pushing a barge",
+          "diag": ""
+        }
+      ],
+      "status": "legitimate",
+      "found": "Rule 18: a power-driven vessel keeps clear of RAM and fishing. A pilot vessel and a vessel pushing a barge are power-driven and must keep out of the way of the other listed vessels.",
+      "changed": "No change",
+      "citation": "Rule 18"
+    },
+    {
+      "ids": [
+        1210,
+        1234
+      ],
+      "stem": "INTERNATIONAL ONLY You are underway in a narrow channel, and you are being overtaken by a vessel astern.  After the overtaking vessel sounds the proper signal indicating his intention to pass your vessel on your starboard side, you signal your agreement by sounding __________.",
+      "keys": [
+        {
+          "id": 1210,
+          "ans": "D",
+          "correct": "one prolonged, one short, one prolonged, and one short blast in that order",
+          "diag": ""
+        },
+        {
+          "id": 1234,
+          "ans": "B",
+          "correct": "one prolonged, one short, one prolonged, and one short blast",
+          "diag": ""
+        }
+      ],
+      "status": "wording",
+      "found": "International narrow-channel overtaking: vessel being overtaken signals agreement with one prolonged, one short, one prolonged, one short (Rule 34(c)(ii) International).",
+      "changed": "No change",
+      "citation": "Rule 34(c) International"
+    },
+    {
+      "ids": [
+        1212,
+        1248
+      ],
+      "stem": "INTERNATIONAL ONLY A vessel constrained by her draft may display __________.",
+      "keys": [
+        {
+          "id": 1212,
+          "ans": "A",
+          "correct": "three all-round red lights",
+          "diag": ""
+        },
+        {
+          "id": 1248,
+          "ans": "C",
+          "correct": "three all-round red lights in addition to the lights required for a power-driven vessel of her class",
+          "diag": ""
+        }
+      ],
+      "status": "legitimate",
+      "found": "CBD may show three all-round red lights in addition to Rule 23 lights (Rule 28).",
+      "changed": "No change",
+      "citation": "Rule 28"
+    },
+    {
+      "ids": [
+        1225,
+        1262
+      ],
+      "stem": "INTERNATIONAL ONLY Which vessel shall avoid impeding the safe passage of a vessel constrained by her draft?",
+      "keys": [
+        {
+          "id": 1225,
+          "ans": "B",
+          "correct": "A fishing vessel",
+          "diag": ""
+        },
+        {
+          "id": 1262,
+          "ans": "B",
+          "correct": "A sailing vessel",
+          "diag": ""
+        }
+      ],
+      "status": "legitimate",
+      "found": "Any vessel other than NUC or RAM shall avoid impeding a CBD (Rule 18(d) International). Fishing and sailing vessels both have that duty; each item lists only one of them.",
+      "changed": "No change",
+      "citation": "Rule 18(d) International"
+    }
+  ],
+  "same_key_groups": [
+    {
+      "ids": [
+        5,
+        32,
+        73
+      ],
+      "stem": "INLAND ONLY You are overtaking a power-driven vessel in a narrow channel and wish to leave her on your starboard side.  You may __________.",
+      "keys": [
+        {
+          "id": 5,
+          "ans": "A",
+          "correct": "attempt to contact her on the radiotelephone to arrange for the passage",
+          "diag": ""
+        },
+        {
+          "id": 32,
+          "ans": "B",
+          "correct": "attempt to contact her on the radiotelephone to arrange for the passage",
+          "diag": ""
+        },
+        {
+          "id": 73,
+          "ans": "D",
+          "correct": "attempt to contact her on the radiotelephone to arrange for the passage",
+          "diag": ""
+        }
+      ],
+      "status": "same-key",
+      "found": "Same stem and same correct-answer text ('attempt to contact her on the radiotelephone to arrange for the passage') with different distractors. Diagrams: none.",
+      "changed": "No change",
+      "citation": "Shared key; item rule tag(s): Rule 34, Rule 9."
+    },
+    {
+      "ids": [
+        46,
+        112
+      ],
+      "stem": "INLAND ONLY At night, a barge moored in a slip used primarily for mooring purposes shall __________.",
+      "keys": [
+        {
+          "id": 46,
+          "ans": "A",
+          "correct": "not be required to be lighted",
+          "diag": ""
+        },
+        {
+          "id": 112,
+          "ans": "D",
+          "correct": "not be required to be lighted",
+          "diag": ""
+        }
+      ],
+      "status": "same-key",
+      "found": "Same stem and same correct-answer text ('not be required to be lighted') with different distractors. Diagrams: none.",
+      "changed": "No change",
+      "citation": "Shared key; item rule tag(s): (untagged)."
+    },
+    {
+      "ids": [
+        49,
+        67
+      ],
+      "stem": "INLAND ONLY A power-driven vessel, when leaving a dock or berth, is required to sound __________.",
+      "keys": [
+        {
+          "id": 49,
+          "ans": "C",
+          "correct": "one prolonged blast",
+          "diag": ""
+        },
+        {
+          "id": 67,
+          "ans": "C",
+          "correct": "one prolonged blast",
+          "diag": ""
+        }
+      ],
+      "status": "same-key",
+      "found": "Same stem and same key: one prolonged blast. Inland Rule 34(g) requires that signal when a power-driven vessel leaves a dock or berth. The audit listed this pair as a conflict, but the correct-answer text is identical.",
+      "changed": "No change",
+      "citation": "Rule 34(g) Inland"
+    },
+    {
+      "ids": [
+        54,
+        208
+      ],
+      "stem": "INLAND ONLY  A barge more than 50 meters long would be required to show how many white anchor lights when anchored in a Secretary approved \"special anchorage area\"?",
+      "keys": [
+        {
+          "id": 54,
+          "ans": "B",
+          "correct": "2",
+          "diag": ""
+        },
+        {
+          "id": 208,
+          "ans": "C",
+          "correct": "2",
+          "diag": ""
+        }
+      ],
+      "status": "same-key",
+      "found": "Same stem and same key: 2 white anchor lights. A barge over 50 m is not covered by the <20 m special-anchorage exemption.",
+      "changed": "No change",
+      "citation": "Rule 30(a); Rule 30(g) Inland"
+    },
+    {
+      "ids": [
+        93,
+        105
+      ],
+      "stem": "INLAND ONLY You are overtaking another power-driven vessel and sound a whistle signal indicating that you intend to pass the vessel along her starboard side.  If the other vessel answers your signal with five short and rapid blasts, you should __________.",
+      "keys": [
+        {
+          "id": 93,
+          "ans": "A",
+          "correct": "not overtake the other vessel until both vessels exchange the same passing signal",
+          "diag": ""
+        },
+        {
+          "id": 105,
+          "ans": "C",
+          "correct": "not overtake the other vessel until both vessels exchange the same passing signal",
+          "diag": ""
+        }
+      ],
+      "status": "same-key",
+      "found": "Same stem and same correct-answer text ('not overtake the other vessel until both vessels exchange the same passing signal') with different distractors. Diagrams: none.",
+      "changed": "No change",
+      "citation": "Shared key; item rule tag(s): Rule 34."
+    },
+    {
+      "ids": [
+        140,
+        141
+      ],
+      "stem": "INLAND ONLY A light used to signal passing intentions must  be an __________.",
+      "keys": [
+        {
+          "id": 140,
+          "ans": "C",
+          "correct": "all-round white or yellow light",
+          "diag": ""
+        },
+        {
+          "id": 141,
+          "ans": "D",
+          "correct": "all-round white or yellow light",
+          "diag": ""
+        }
+      ],
+      "status": "same-key",
+      "found": "Same stem and same correct-answer text ('all-round white or yellow light') with different distractors. Diagrams: none.",
+      "changed": "No change",
+      "citation": "Shared key; item rule tag(s): Rule 23."
+    },
+    {
+      "ids": [
+        150,
+        151
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND You are underway at night and you sight the lights shown.  You know these lights indicate a __________.",
+      "keys": [
+        {
+          "id": 150,
+          "ans": "C",
+          "correct": "sailing vessel",
+          "diag": "DIAGRAM 47"
+        },
+        {
+          "id": 151,
+          "ans": "A",
+          "correct": "sailing vessel",
+          "diag": "DIAGRAM 47"
+        }
+      ],
+      "status": "same-key",
+      "found": "Same stem and same correct-answer text ('sailing vessel') with different distractors. Diagrams: DIAGRAM 47.",
+      "changed": "No change",
+      "citation": "Shared key; item rule tag(s): Rule 26."
+    },
+    {
+      "ids": [
+        152,
+        153
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND  You are underway at night and you sight the lights shown.  You know these lights indicate a(n) __________.",
+      "keys": [
+        {
+          "id": 152,
+          "ans": "A",
+          "correct": "sailing vessel",
+          "diag": "DIAGRAM 47"
+        },
+        {
+          "id": 153,
+          "ans": "B",
+          "correct": "sailing vessel",
+          "diag": "DIAGRAM 47"
+        }
+      ],
+      "status": "same-key",
+      "found": "Same stem and same correct-answer text ('sailing vessel') with different distractors. Diagrams: DIAGRAM 47.",
+      "changed": "No change",
+      "citation": "Shared key; item rule tag(s): Rule 24."
+    },
+    {
+      "ids": [
+        160,
+        214,
+        324
+      ],
+      "stem": "INLAND ONLY A commercial vessel engaged in public safety activities may display a(n) __________.",
+      "keys": [
+        {
+          "id": 160,
+          "ans": "D",
+          "correct": "alternately flashing red and yellow light",
+          "diag": ""
+        },
+        {
+          "id": 214,
+          "ans": "A",
+          "correct": "alternately flashing red and yellow light",
+          "diag": ""
+        },
+        {
+          "id": 324,
+          "ans": "B",
+          "correct": "alternately flashing red and yellow light",
+          "diag": ""
+        }
+      ],
+      "status": "same-key",
+      "found": "Same stem and same correct-answer text ('alternately flashing red and yellow light') with different distractors. Diagrams: none.",
+      "changed": "No change",
+      "citation": "Shared key; item rule tag(s): Annex V."
+    },
+    {
+      "ids": [
+        161,
+        162
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND  You are on a vessel heading due south and see the lights shown one point on your port bow.  This vessel could be heading __________.",
+      "keys": [
+        {
+          "id": 161,
+          "ans": "C",
+          "correct": "NW",
+          "diag": "DIAGRAM 51"
+        },
+        {
+          "id": 162,
+          "ans": "D",
+          "correct": "NW",
+          "diag": "DIAGRAM 51"
+        }
+      ],
+      "status": "same-key",
+      "found": "Same stem and same correct-answer text ('NW') with different distractors. Diagrams: DIAGRAM 51.",
+      "changed": "No change",
+      "citation": "Shared key; item rule tag(s): Rule 23."
+    },
+    {
+      "ids": [
+        163,
+        164,
+        165,
+        348
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND  You are on a vessel heading due north and see the lights shown one point on your port bow.  This vessel could be heading __________.",
+      "keys": [
+        {
+          "id": 163,
+          "ans": "A",
+          "correct": "SE",
+          "diag": "DIAGRAM 51"
+        },
+        {
+          "id": 164,
+          "ans": "D",
+          "correct": "SE",
+          "diag": "DIAGRAM 51"
+        },
+        {
+          "id": 165,
+          "ans": "C",
+          "correct": "SE",
+          "diag": "DIAGRAM 51"
+        },
+        {
+          "id": 348,
+          "ans": "B",
+          "correct": "SE",
+          "diag": "DIAGRAM 51"
+        }
+      ],
+      "status": "same-key",
+      "found": "Same stem and same correct-answer text ('SE') with different distractors. Diagrams: DIAGRAM 51.",
+      "changed": "No change",
+      "citation": "Shared key; item rule tag(s): Rule 23."
+    },
+    {
+      "ids": [
+        166,
+        167
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND  You are on a vessel and see ahead the lights shown.  They indicate a __________.",
+      "keys": [
+        {
+          "id": 166,
+          "ans": "B",
+          "correct": "vessel crossing from your port",
+          "diag": "DIAGRAM 59"
+        },
+        {
+          "id": 167,
+          "ans": "D",
+          "correct": "vessel crossing from your port",
+          "diag": "DIAGRAM 59"
+        }
+      ],
+      "status": "same-key",
+      "found": "Same stem and same correct-answer text ('vessel crossing from your port') with different distractors. Diagrams: DIAGRAM 59.",
+      "changed": "No change",
+      "citation": "Shared key; item rule tag(s): Rule 23."
+    },
+    {
+      "ids": [
+        168,
+        169
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND  You are on watch and sight a vessel showing only these lights.  They indicate a __________.",
+      "keys": [
+        {
+          "id": 168,
+          "ans": "C",
+          "correct": "power-driven vessel",
+          "diag": "DIAGRAM 59"
+        },
+        {
+          "id": 169,
+          "ans": "B",
+          "correct": "power-driven vessel",
+          "diag": "DIAGRAM 59"
+        }
+      ],
+      "status": "same-key",
+      "found": "Same stem and same correct-answer text ('power-driven vessel') with different distractors. Diagrams: DIAGRAM 59.",
+      "changed": "No change",
+      "citation": "Shared key; item rule tag(s): Rule 26."
+    },
+    {
+      "ids": [
+        175,
+        176
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND  At night, you see the display of lights shown.  They indicate a(n) __________.",
+      "keys": [
+        {
+          "id": 175,
+          "ans": "A",
+          "correct": "sailing vessel",
+          "diag": "DIAGRAM 74"
+        },
+        {
+          "id": 176,
+          "ans": "B",
+          "correct": "sailing vessel",
+          "diag": "DIAGRAM 74"
+        }
+      ],
+      "status": "same-key",
+      "found": "Same stem and same correct-answer text ('sailing vessel') with different distractors. Diagrams: DIAGRAM 74.",
+      "changed": "No change",
+      "citation": "Shared key; item rule tag(s): Rule 25, Rule 26."
+    },
+    {
+      "ids": [
+        205,
+        216
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND  Vessel \"A\" is overtaking vessel \"B\" as shown.  Vessel \"A\" is the __________.",
+      "keys": [
+        {
+          "id": 205,
+          "ans": "A",
+          "correct": "give-way vessel",
+          "diag": "DIAGRAM 17"
+        },
+        {
+          "id": 216,
+          "ans": "B",
+          "correct": "give-way vessel",
+          "diag": "DIAGRAM 17"
+        }
+      ],
+      "status": "same-key",
+      "found": "Same stem and same correct-answer text ('give-way vessel') with different distractors. Diagrams: DIAGRAM 17.",
+      "changed": "No change",
+      "citation": "Shared key; item rule tag(s): Rule 13."
+    },
+    {
+      "ids": [
+        223,
+        224
+      ],
+      "stem": "INTERNATIONAL ONLY  Vessel \"A\" is overtaking vessel \"B\" on open waters as shown and will pass without changing course. Vessel \"A\" should sound __________.",
+      "keys": [
+        {
+          "id": 223,
+          "ans": "D",
+          "correct": "no whistle signal",
+          "diag": "DIAGRAM 17"
+        },
+        {
+          "id": 224,
+          "ans": "A",
+          "correct": "no whistle signal",
+          "diag": "DIAGRAM 17"
+        }
+      ],
+      "status": "same-key",
+      "found": "Same stem and same correct-answer text ('no whistle signal') with different distractors. Diagrams: DIAGRAM 17.",
+      "changed": "No change",
+      "citation": "Shared key; item rule tag(s): Rule 34."
+    },
+    {
+      "ids": [
+        259,
+        260,
+        261,
+        262
+      ],
+      "stem": "INLAND ONLY  While underway you sight the lights shown with the yellow lights flashing, you should __________.",
+      "keys": [
+        {
+          "id": 259,
+          "ans": "D",
+          "correct": "pass between the two sets of vertical red lights",
+          "diag": "DIAGRAM 81"
+        },
+        {
+          "id": 260,
+          "ans": "C",
+          "correct": "pass between the two sets of vertical red lights",
+          "diag": "DIAGRAM 81"
+        },
+        {
+          "id": 261,
+          "ans": "B",
+          "correct": "pass between the two sets of vertical red lights",
+          "diag": "DIAGRAM 81"
+        },
+        {
+          "id": 262,
+          "ans": "A",
+          "correct": "pass between the two sets of vertical red lights",
+          "diag": "DIAGRAM 81"
+        }
+      ],
+      "status": "same-key",
+      "found": "Same stem and same correct-answer text ('pass between the two sets of vertical red lights') with different distractors. Diagrams: DIAGRAM 81.",
+      "changed": "No change",
+      "citation": "Shared key; item rule tag(s): Rule 23."
+    },
+    {
+      "ids": [
+        263,
+        264,
+        265,
+        266
+      ],
+      "stem": "INLAND ONLY  While underway you sight the lights shown with the yellow lights flashing. The lights displayed should be __________.",
+      "keys": [
+        {
+          "id": 263,
+          "ans": "A",
+          "correct": "visible at night and during periods of restricted visibility",
+          "diag": "DIAGRAM 81"
+        },
+        {
+          "id": 264,
+          "ans": "C",
+          "correct": "visible at night and during periods of restricted visibility",
+          "diag": "DIAGRAM 81"
+        },
+        {
+          "id": 265,
+          "ans": "B",
+          "correct": "visible at night and during periods of restricted visibility",
+          "diag": "DIAGRAM 81"
+        },
+        {
+          "id": 266,
+          "ans": "D",
+          "correct": "visible at night and during periods of restricted visibility",
+          "diag": "DIAGRAM 81"
+        }
+      ],
+      "status": "same-key",
+      "found": "Same stem and same correct-answer text ('visible at night and during periods of restricted visibility') with different distractors. Diagrams: DIAGRAM 81.",
+      "changed": "No change",
+      "citation": "Shared key; item rule tag(s): Rule 23."
+    },
+    {
+      "ids": [
+        267,
+        268,
+        269,
+        351
+      ],
+      "stem": "INLAND ONLY  While underway you sight the lights shown with the yellow lights flashing. The lights displayed are from a __________.",
+      "keys": [
+        {
+          "id": 267,
+          "ans": "B",
+          "correct": "dredge pipeline",
+          "diag": "DIAGRAM 81"
+        },
+        {
+          "id": 268,
+          "ans": "C",
+          "correct": "dredge pipeline",
+          "diag": "DIAGRAM 81"
+        },
+        {
+          "id": 269,
+          "ans": "D",
+          "correct": "dredge pipeline",
+          "diag": "DIAGRAM 81"
+        },
+        {
+          "id": 351,
+          "ans": "A",
+          "correct": "dredge pipeline",
+          "diag": "DIAGRAM 81"
+        }
+      ],
+      "status": "same-key",
+      "found": "Same stem and same correct-answer text ('dredge pipeline') with different distractors. Diagrams: DIAGRAM 81.",
+      "changed": "No change",
+      "citation": "Shared key; item rule tag(s): Rule 26, Rule 27."
+    },
+    {
+      "ids": [
+        279,
+        280,
+        281
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND  A vessel displaying the lights shown is a(n) __________.",
+      "keys": [
+        {
+          "id": 279,
+          "ans": "D",
+          "correct": "vessel towing astern",
+          "diag": "DIAGRAM 79"
+        },
+        {
+          "id": 280,
+          "ans": "A",
+          "correct": "vessel towing astern",
+          "diag": "DIAGRAM 79"
+        },
+        {
+          "id": 281,
+          "ans": "B",
+          "correct": "vessel towing astern",
+          "diag": "DIAGRAM 79"
+        }
+      ],
+      "status": "same-key",
+      "found": "Same stem and same correct-answer text ('vessel towing astern') with different distractors. Diagrams: DIAGRAM 79.",
+      "changed": "No change",
+      "citation": "Shared key; item rule tag(s): Rule 24."
+    },
+    {
+      "ids": [
+        282,
+        283
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND  A vessel displaying the lights shown is a vessel __________.",
+      "keys": [
+        {
+          "id": 282,
+          "ans": "D",
+          "correct": "towing astern",
+          "diag": "DIAGRAM 79"
+        },
+        {
+          "id": 283,
+          "ans": "D",
+          "correct": "towing astern",
+          "diag": "DIAGRAM 79"
+        }
+      ],
+      "status": "same-key",
+      "found": "Same stem and same correct-answer text ('towing astern') with different distractors. Diagrams: DIAGRAM 79.",
+      "changed": "No change",
+      "citation": "Shared key; item rule tag(s): Rule 24."
+    },
+    {
+      "ids": [
+        288,
+        289,
+        290
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND  At night a vessel displaying the lights as shown is __________.",
+      "keys": [
+        {
+          "id": 288,
+          "ans": "A",
+          "correct": "fishing",
+          "diag": "DIAGRAM 82"
+        },
+        {
+          "id": 289,
+          "ans": "C",
+          "correct": "fishing",
+          "diag": "DIAGRAM 82"
+        },
+        {
+          "id": 290,
+          "ans": "D",
+          "correct": "fishing",
+          "diag": "DIAGRAM 82"
+        }
+      ],
+      "status": "same-key",
+      "found": "Same stem and same correct-answer text ('fishing') with different distractors. Diagrams: DIAGRAM 82.",
+      "changed": "No change",
+      "citation": "Shared key; item rule tag(s): Rule 26."
+    },
+    {
+      "ids": [
+        291,
+        292,
+        293,
+        294
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND  Which dayshape(s) would be displayed by the vessel engaged in the operation indicated by the lights shown.",
+      "keys": [
+        {
+          "id": 291,
+          "ans": "A",
+          "correct": "two cones with apexes together",
+          "diag": "DIAGRAM 82"
+        },
+        {
+          "id": 292,
+          "ans": "B",
+          "correct": "two cones with apexes together",
+          "diag": "DIAGRAM 82"
+        },
+        {
+          "id": 293,
+          "ans": "C",
+          "correct": "two cones with apexes together",
+          "diag": "DIAGRAM 82"
+        },
+        {
+          "id": 294,
+          "ans": "D",
+          "correct": "two cones with apexes together",
+          "diag": "DIAGRAM 82"
+        }
+      ],
+      "status": "same-key",
+      "found": "Same stem and same correct-answer text ('two cones with apexes together') with different distractors. Diagrams: DIAGRAM 82.",
+      "changed": "No change",
+      "citation": "Shared key; item rule tag(s): Rule 23."
+    },
+    {
+      "ids": [
+        298,
+        303,
+        306
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND  Diagram \"B\" shows the arc of visibility of a __________.",
+      "keys": [
+        {
+          "id": 298,
+          "ans": "C",
+          "correct": "green sidelight",
+          "diag": "DIAGRAM 23"
+        },
+        {
+          "id": 303,
+          "ans": "B",
+          "correct": "green sidelight",
+          "diag": "DIAGRAM 23"
+        },
+        {
+          "id": 306,
+          "ans": "C",
+          "correct": "green sidelight",
+          "diag": "DIAGRAM 23"
+        }
+      ],
+      "status": "same-key",
+      "found": "Same stem and same correct-answer text ('green sidelight') with different distractors. Diagrams: DIAGRAM 23.",
+      "changed": "No change",
+      "citation": "Shared key; item rule tag(s): Rule 21."
+    },
+    {
+      "ids": [
+        302,
+        308
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND  Diagram \"C\" shows the arc of visibility of a __________.",
+      "keys": [
+        {
+          "id": 302,
+          "ans": "D",
+          "correct": "None of the above",
+          "diag": "DIAGRAM 23"
+        },
+        {
+          "id": 308,
+          "ans": "D",
+          "correct": "None of the above",
+          "diag": "DIAGRAM 23"
+        }
+      ],
+      "status": "same-key",
+      "found": "Same stem and same correct-answer text ('None of the above') with different distractors. Diagrams: DIAGRAM 23.",
+      "changed": "No change",
+      "citation": "Shared key; item rule tag(s): Rule 21."
+    },
+    {
+      "ids": [
+        321,
+        322
+      ],
+      "stem": "INTERNATIONAL ONLY  Two power-driven vessels are crossing within one half mile of each other as shown.  Vessel \"A\" sounds one short blast of the whistle.  Vessel \"B\" should sound __________.",
+      "keys": [
+        {
+          "id": 321,
+          "ans": "D",
+          "correct": "None of the above",
+          "diag": "DIAGRAM 42"
+        },
+        {
+          "id": 322,
+          "ans": "D",
+          "correct": "None of the above",
+          "diag": "DIAGRAM 42"
+        }
+      ],
+      "status": "same-key",
+      "found": "Same stem and same correct-answer text ('None of the above') with different distractors. Diagrams: DIAGRAM 42.",
+      "changed": "No change",
+      "citation": "Shared key; item rule tag(s): Rule 34."
+    },
+    {
+      "ids": [
+        333,
+        334
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND  Two power-driven vessels are crossing as shown.  Vessel \"A\" sounds two short blasts on the whistle.  You are on vessel \"B\" and are in doubt that sufficient action is being taken by vessel \"A\" to avoid collision.  You should __________.",
+      "keys": [
+        {
+          "id": 333,
+          "ans": "C",
+          "correct": "sound five or more short and rapid blasts",
+          "diag": "DIAGRAM 42"
+        },
+        {
+          "id": 334,
+          "ans": "D",
+          "correct": "sound five or more short and rapid blasts",
+          "diag": "DIAGRAM 42"
+        }
+      ],
+      "status": "same-key",
+      "found": "Same stem and same correct-answer text ('sound five or more short and rapid blasts') with different distractors. Diagrams: DIAGRAM 42.",
+      "changed": "No change",
+      "citation": "Shared key; item rule tag(s): Rule 34."
+    },
+    {
+      "ids": [
+        340,
+        341
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND  Two power-driven vessels are crossing as shown.  Vessel \"A\" sounds one short blast on the whistle.  Vessel \"A\" is the __________.",
+      "keys": [
+        {
+          "id": 340,
+          "ans": "B",
+          "correct": "give-way vessel",
+          "diag": "DIAGRAM 42"
+        },
+        {
+          "id": 341,
+          "ans": "C",
+          "correct": "give-way vessel",
+          "diag": "DIAGRAM 42"
+        }
+      ],
+      "status": "same-key",
+      "found": "Same stem and same correct-answer text ('give-way vessel') with different distractors. Diagrams: DIAGRAM 42.",
+      "changed": "No change",
+      "citation": "Shared key; item rule tag(s): Rule 34."
+    },
+    {
+      "ids": [
+        357,
+        358,
+        359
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND  You see ONLY the light shown.  This could be a vessel __________.",
+      "keys": [
+        {
+          "id": 357,
+          "ans": "C",
+          "correct": "under oars",
+          "diag": "DIAGRAM 80"
+        },
+        {
+          "id": 358,
+          "ans": "B",
+          "correct": "under oars",
+          "diag": "DIAGRAM 80"
+        },
+        {
+          "id": 359,
+          "ans": "A",
+          "correct": "under oars",
+          "diag": "DIAGRAM 80"
+        }
+      ],
+      "status": "same-key",
+      "found": "Same stem and same correct-answer text ('under oars') with different distractors. Diagrams: DIAGRAM 80.",
+      "changed": "No change",
+      "citation": "Shared key; item rule tag(s): Rule 24."
+    },
+    {
+      "ids": [
+        399,
+        1146
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND If you are the stand-on vessel  in a crossing situation, you may take action to avoid collision by your maneuver alone.  When may this action be  taken?",
+      "keys": [
+        {
+          "id": 399,
+          "ans": "D",
+          "correct": "When it becomes apparent to you that the give-way vessel is not taking appropriate action",
+          "diag": ""
+        },
+        {
+          "id": 1146,
+          "ans": "C",
+          "correct": "When it becomes apparent to you that the give-way vessel is not taking appropriate action",
+          "diag": ""
+        }
+      ],
+      "status": "same-key",
+      "found": "Same stem and same correct-answer text ('When it becomes apparent to you that the give-way vessel is not taking appropriate action') with different distractors. Diagrams: none.",
+      "changed": "No change",
+      "citation": "Shared key; item rule tag(s): Rule 15."
+    },
+    {
+      "ids": [
+        407,
+        626
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND Which statement is TRUE concerning a vessel equipped with operational radar?",
+      "keys": [
+        {
+          "id": 407,
+          "ans": "A",
+          "correct": "She must use this equipment to obtain early warning of risk of collision.",
+          "diag": ""
+        },
+        {
+          "id": 626,
+          "ans": "A",
+          "correct": "She must use this equipment to obtain early warning of risk of collision.",
+          "diag": ""
+        }
+      ],
+      "status": "same-key",
+      "found": "Same stem and same correct-answer text ('She must use this equipment to obtain early warning of risk of collision.') with different distractors. Diagrams: none.",
+      "changed": "No change",
+      "citation": "Shared key; item rule tag(s): (untagged)."
+    },
+    {
+      "ids": [
+        408,
+        1049
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND A 200-meter vessel is aground in fog.  Which signal is optional?",
+      "keys": [
+        {
+          "id": 408,
+          "ans": "C",
+          "correct": "A whistle signal",
+          "diag": ""
+        },
+        {
+          "id": 1049,
+          "ans": "B",
+          "correct": "A whistle signal",
+          "diag": ""
+        }
+      ],
+      "status": "same-key",
+      "found": "Same stem and same correct-answer text ('A whistle signal') with different distractors. Diagrams: none.",
+      "changed": "No change",
+      "citation": "Shared key; item rule tag(s): Rule 35."
+    },
+    {
+      "ids": [
+        417,
+        1141
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND If two sailing vessels are running free with the wind on the same side, which one must keep clear of the other?",
+      "keys": [
+        {
+          "id": 417,
+          "ans": "D",
+          "correct": "The one to windward",
+          "diag": ""
+        },
+        {
+          "id": 1141,
+          "ans": "B",
+          "correct": "The one to windward",
+          "diag": ""
+        }
+      ],
+      "status": "same-key",
+      "found": "Same stem and same correct-answer text ('The one to windward') with different distractors. Diagrams: none.",
+      "changed": "No change",
+      "citation": "Shared key; item rule tag(s): Rule 12."
+    },
+    {
+      "ids": [
+        420,
+        1086
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND Additional light signals are provided in the Annexes to the Rules for vessels __________.",
+      "keys": [
+        {
+          "id": 420,
+          "ans": "A",
+          "correct": "engaged in fishing",
+          "diag": ""
+        },
+        {
+          "id": 1086,
+          "ans": "B",
+          "correct": "engaged in fishing",
+          "diag": ""
+        }
+      ],
+      "status": "same-key",
+      "found": "Same stem and same correct-answer text ('engaged in fishing') with different distractors. Diagrams: none.",
+      "changed": "No change",
+      "citation": "Shared key; item rule tag(s): Rule 24."
+    },
+    {
+      "ids": [
+        446,
+        837
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND Which statement is TRUE concerning seaplanes on the water?",
+      "keys": [
+        {
+          "id": 446,
+          "ans": "D",
+          "correct": "A seaplane on the water shall, in general, keep well clear  of all vessels.",
+          "diag": ""
+        },
+        {
+          "id": 837,
+          "ans": "D",
+          "correct": "A seaplane on the water shall, in general, keep well clear  of all vessels.",
+          "diag": ""
+        }
+      ],
+      "status": "same-key",
+      "found": "Same stem and same correct-answer text ('A seaplane on the water shall, in general, keep well clear  of all vessels.') with different distractors. Diagrams: none.",
+      "changed": "No change",
+      "citation": "Shared key; item rule tag(s): Rule 18."
+    },
+    {
+      "ids": [
+        448,
+        818
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND Vessels \"A\" and \"B\" are crossing as shown.  Which statement is TRUE?",
+      "keys": [
+        {
+          "id": 448,
+          "ans": "D",
+          "correct": "Vessel \"A\" must keep clear of vessel \"B\".",
+          "diag": "DIAGRAM 26"
+        },
+        {
+          "id": 818,
+          "ans": "D",
+          "correct": "Vessel \"A\" must keep clear of vessel \"B\".",
+          "diag": "DIAGRAM 30"
+        }
+      ],
+      "status": "same-key",
+      "found": "Same stem and same key (A must keep clear of B), but the items use different diagrams (26 vs 30). Keys agree with each other; diagram-specific geometry was not re-litigated beyond the shared crossing duty.",
+      "changed": "No change",
+      "citation": "Rule 15"
+    },
+    {
+      "ids": [
+        451,
+        1054
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND You are underway in fog when you hear the rapid ringing of a bell for five seconds followed  by the sounding of a gong for five seconds.  This signal indicates a vessel __________.",
+      "keys": [
+        {
+          "id": 451,
+          "ans": "B",
+          "correct": "more than 100 meters in length, at anchor",
+          "diag": ""
+        },
+        {
+          "id": 1054,
+          "ans": "C",
+          "correct": "more than 100 meters in length, at anchor",
+          "diag": ""
+        }
+      ],
+      "status": "same-key",
+      "found": "Same stem and same correct-answer text ('more than 100 meters in length, at anchor') with different distractors. Diagrams: none.",
+      "changed": "No change",
+      "citation": "Shared key; item rule tag(s): Rule 35."
+    },
+    {
+      "ids": [
+        475,
+        1032
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND Which vessel may sound the danger signal?",
+      "keys": [
+        {
+          "id": 475,
+          "ans": "D",
+          "correct": "All of the above",
+          "diag": ""
+        },
+        {
+          "id": 1032,
+          "ans": "D",
+          "correct": "All of the above",
+          "diag": ""
+        }
+      ],
+      "status": "same-key",
+      "found": "Same stem and same correct-answer text ('All of the above') with different distractors. Diagrams: none.",
+      "changed": "No change",
+      "citation": "Shared key; item rule tag(s): Rule 34."
+    },
+    {
+      "ids": [
+        490,
+        1089
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND A vessel may use any sound or light signals to attract the attention of another vessel as long as __________.",
+      "keys": [
+        {
+          "id": 490,
+          "ans": "D",
+          "correct": "the signal cannot be mistaken for a signal authorized by the Rules",
+          "diag": ""
+        },
+        {
+          "id": 1089,
+          "ans": "C",
+          "correct": "the signal cannot be mistaken for a signal authorized by the Rules",
+          "diag": ""
+        }
+      ],
+      "status": "same-key",
+      "found": "Same stem and same correct-answer text ('the signal cannot be mistaken for a signal authorized by the Rules') with different distractors. Diagrams: none.",
+      "changed": "No change",
+      "citation": "Shared key; item rule tag(s): Rule 23."
+    },
+    {
+      "ids": [
+        510,
+        1088
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND A distress signal __________.",
+      "keys": [
+        {
+          "id": 510,
+          "ans": "B",
+          "correct": "may be used separately or with other distress signals",
+          "diag": ""
+        },
+        {
+          "id": 1088,
+          "ans": "C",
+          "correct": "may be used separately or with other distress signals",
+          "diag": ""
+        }
+      ],
+      "status": "same-key",
+      "found": "Same stem and same correct-answer text ('may be used separately or with other distress signals') with different distractors. Diagrams: none.",
+      "changed": "No change",
+      "citation": "Shared key; item rule tag(s): Rule 35."
+    },
+    {
+      "ids": [
+        513,
+        1142
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND Which statement is TRUE concerning two sailing vessels approaching each other?",
+      "keys": [
+        {
+          "id": 513,
+          "ans": "A",
+          "correct": "A sailing vessel overtaking another is the give-way vessel.",
+          "diag": ""
+        },
+        {
+          "id": 1142,
+          "ans": "B",
+          "correct": "A sailing vessel overtaking another is the give-way vessel.",
+          "diag": ""
+        }
+      ],
+      "status": "same-key",
+      "found": "Same stem and same correct-answer text ('A sailing vessel overtaking another is the give-way vessel.') with different distractors. Diagrams: none.",
+      "changed": "No change",
+      "citation": "Shared key; item rule tag(s): Rule 12."
+    },
+    {
+      "ids": [
+        534,
+        1116
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND A vessel transferring cargo while underway is classified by the Rules as a vessel __________.",
+      "keys": [
+        {
+          "id": 534,
+          "ans": "C",
+          "correct": "restricted in her ability to maneuver",
+          "diag": ""
+        },
+        {
+          "id": 1116,
+          "ans": "A",
+          "correct": "restricted in her ability to maneuver",
+          "diag": ""
+        }
+      ],
+      "status": "same-key",
+      "found": "Same stem and same correct-answer text ('restricted in her ability to maneuver') with different distractors. Diagrams: none.",
+      "changed": "No change",
+      "citation": "Shared key; item rule tag(s): (untagged)."
+    },
+    {
+      "ids": [
+        541,
+        1163
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND A fog signal of one short, one  prolonged, and one short blast may be sounded by a __________.",
+      "keys": [
+        {
+          "id": 541,
+          "ans": "A",
+          "correct": "vessel at anchor",
+          "diag": ""
+        },
+        {
+          "id": 1163,
+          "ans": "B",
+          "correct": "vessel at anchor",
+          "diag": ""
+        }
+      ],
+      "status": "same-key",
+      "found": "Same stem and same correct-answer text ('vessel at anchor') with different distractors. Diagrams: none.",
+      "changed": "No change",
+      "citation": "Shared key; item rule tag(s): Rule 35."
+    },
+    {
+      "ids": [
+        547,
+        845
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND A power-driven vessel towing another vessel astern (tow less than 200 meters) shall show __________.",
+      "keys": [
+        {
+          "id": 547,
+          "ans": "B",
+          "correct": "two masthead lights in a vertical line instead of either the forward or after masthead lights",
+          "diag": ""
+        },
+        {
+          "id": 845,
+          "ans": "C",
+          "correct": "two masthead lights in a vertical line instead of either the forward or after masthead lights",
+          "diag": ""
+        }
+      ],
+      "status": "same-key",
+      "found": "Same stem and same correct-answer text ('two masthead lights in a vertical line instead of either the forward or after masthead lights') with different distractors. Diagrams: none.",
+      "changed": "No change",
+      "citation": "Shared key; item rule tag(s): Rule 24."
+    },
+    {
+      "ids": [
+        665,
+        891
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND Which vessel is to sound a fog  signal of one prolonged followed by two short blasts?",
+      "keys": [
+        {
+          "id": 665,
+          "ans": "D",
+          "correct": "All of the above",
+          "diag": ""
+        },
+        {
+          "id": 891,
+          "ans": "D",
+          "correct": "All of the above",
+          "diag": ""
+        }
+      ],
+      "status": "same-key",
+      "found": "Same stem and same correct-answer text ('All of the above') with different distractors. Diagrams: none.",
+      "changed": "No change",
+      "citation": "Shared key; item rule tag(s): Rule 35."
+    },
+    {
+      "ids": [
+        712,
+        1124
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND \"safe speed\" is defined as that speed where __________.",
+      "keys": [
+        {
+          "id": 712,
+          "ans": "B",
+          "correct": "you can take proper and effective action to avoid collision",
+          "diag": ""
+        },
+        {
+          "id": 1124,
+          "ans": "D",
+          "correct": "you can take proper and effective action to avoid collision",
+          "diag": ""
+        }
+      ],
+      "status": "same-key",
+      "found": "Same stem and same correct-answer text ('you can take proper and effective action to avoid collision') with different distractors. Diagrams: none.",
+      "changed": "No change",
+      "citation": "Shared key; item rule tag(s): Rule 6."
+    },
+    {
+      "ids": [
+        738,
+        1097,
+        1151
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND  You are the stand-on vessel in a crossing situation.  If you think the give-way vessel is  NOT taking sufficient action to avoid collision, you should sound __________.",
+      "keys": [
+        {
+          "id": 738,
+          "ans": "D",
+          "correct": "the danger signal",
+          "diag": ""
+        },
+        {
+          "id": 1097,
+          "ans": "A",
+          "correct": "the danger signal",
+          "diag": ""
+        },
+        {
+          "id": 1151,
+          "ans": "C",
+          "correct": "the danger signal",
+          "diag": ""
+        }
+      ],
+      "status": "same-key",
+      "found": "Same stem and same correct-answer text ('the danger signal') with different distractors. Diagrams: none.",
+      "changed": "No change",
+      "citation": "Shared key; item rule tag(s): Rule 34."
+    },
+    {
+      "ids": [
+        758,
+        796
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND Which vessel does NOT sound a fog signal of one prolonged followed by two short blasts?",
+      "keys": [
+        {
+          "id": 758,
+          "ans": "B",
+          "correct": "A vessel being towed",
+          "diag": ""
+        },
+        {
+          "id": 796,
+          "ans": "C",
+          "correct": "A vessel being towed",
+          "diag": ""
+        }
+      ],
+      "status": "same-key",
+      "found": "Same stem and same correct-answer text ('A vessel being towed') with different distractors. Diagrams: none.",
+      "changed": "No change",
+      "citation": "Shared key; item rule tag(s): Rule 35."
+    },
+    {
+      "ids": [
+        772,
+        1027
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND Two power-driven vessels are crossing as shown.  Vessel \"A\" sounds three short blasts on the whistle.  This signal means that vessel \"A\" __________.",
+      "keys": [
+        {
+          "id": 772,
+          "ans": "C",
+          "correct": "is backing engines",
+          "diag": "DIAGRAM 42"
+        },
+        {
+          "id": 1027,
+          "ans": "D",
+          "correct": "is backing engines",
+          "diag": "DIAGRAM 42"
+        }
+      ],
+      "status": "same-key",
+      "found": "Same stem and same correct-answer text ('is backing engines') with different distractors. Diagrams: DIAGRAM 42.",
+      "changed": "No change",
+      "citation": "Shared key; item rule tag(s): Rule 34."
+    },
+    {
+      "ids": [
+        773,
+        1051
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND A 200-meter vessel is aground in restricted visibility.  Which signal is optional?",
+      "keys": [
+        {
+          "id": 773,
+          "ans": "C",
+          "correct": "A whistle signal",
+          "diag": ""
+        },
+        {
+          "id": 1051,
+          "ans": "A",
+          "correct": "A whistle signal",
+          "diag": ""
+        }
+      ],
+      "status": "same-key",
+      "found": "Same stem and same correct-answer text ('A whistle signal') with different distractors. Diagrams: none.",
+      "changed": "No change",
+      "citation": "Shared key; item rule tag(s): Rule 35."
+    },
+    {
+      "ids": [
+        789,
+        1109
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND Which statement is TRUE concerning a \"vessel engaged in fishing\"?",
+      "keys": [
+        {
+          "id": 789,
+          "ans": "A",
+          "correct": "The vessel may be using nets, lines, or trawls.",
+          "diag": ""
+        },
+        {
+          "id": 1109,
+          "ans": "C",
+          "correct": "The vessel may be using nets, lines, or trawls.",
+          "diag": ""
+        }
+      ],
+      "status": "same-key",
+      "found": "Same stem and same correct-answer text ('The vessel may be using nets, lines, or trawls.') with different distractors. Diagrams: none.",
+      "changed": "No change",
+      "citation": "Shared key; item rule tag(s): Rule 35."
+    },
+    {
+      "ids": [
+        827,
+        1058
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND A fog signal of one prolonged blast followed by four short blasts would mean the presence of a __________.",
+      "keys": [
+        {
+          "id": 827,
+          "ans": "D",
+          "correct": "power-driven pilot vessel on station underway",
+          "diag": ""
+        },
+        {
+          "id": 1058,
+          "ans": "B",
+          "correct": "power-driven pilot vessel on station underway",
+          "diag": ""
+        }
+      ],
+      "status": "same-key",
+      "found": "Same stem and same correct-answer text ('power-driven pilot vessel on station underway') with different distractors. Diagrams: none.",
+      "changed": "No change",
+      "citation": "Shared key; item rule tag(s): Rule 35."
+    },
+    {
+      "ids": [
+        866,
+        1087
+      ],
+      "stem": "INLAND ONLY  Vessels engaged in fishing may  show the additional signals described in Annex II to the Rules when they are __________.",
+      "keys": [
+        {
+          "id": 866,
+          "ans": "D",
+          "correct": "in close proximity to other vessels engaged in fishing",
+          "diag": ""
+        },
+        {
+          "id": 1087,
+          "ans": "C",
+          "correct": "in close proximity to other vessels engaged in fishing",
+          "diag": ""
+        }
+      ],
+      "status": "same-key",
+      "found": "Same stem and same key about Annex II fishing signals. Annex II is omitted from rules.json, but the shared key is unchanged.",
+      "changed": "No change",
+      "citation": "Rule 26(d); Annex II"
+    },
+    {
+      "ids": [
+        878,
+        1059
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND You are heading due east (090°) and observe a vessel's red sidelight on your port beam.  The vessel may be heading __________.",
+      "keys": [
+        {
+          "id": 878,
+          "ans": "D",
+          "correct": "southwest (225°)",
+          "diag": ""
+        },
+        {
+          "id": 1059,
+          "ans": "D",
+          "correct": "southwest (225°)",
+          "diag": ""
+        }
+      ],
+      "status": "same-key",
+      "found": "Same stem and same correct-answer text ('southwest (225°)') with different distractors. Diagrams: none.",
+      "changed": "No change",
+      "citation": "Shared key; item rule tag(s): Rule 23."
+    },
+    {
+      "ids": [
+        879,
+        1112
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND Which vessel is, by definition, unable to keep out of the way of another vessel?",
+      "keys": [
+        {
+          "id": 879,
+          "ans": "B",
+          "correct": "Vessel restricted in her ability to maneuver",
+          "diag": ""
+        },
+        {
+          "id": 1112,
+          "ans": "D",
+          "correct": "Vessel restricted in her ability to maneuver",
+          "diag": ""
+        }
+      ],
+      "status": "same-key",
+      "found": "Same stem and same correct-answer text ('Vessel restricted in her ability to maneuver') with different distractors. Diagrams: none.",
+      "changed": "No change",
+      "citation": "Shared key; item rule tag(s): Rule 18."
+    },
+    {
+      "ids": [
+        887,
+        1069
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND What equipment for fog signals  is required for a vessel 20 meters in length?",
+      "keys": [
+        {
+          "id": 887,
+          "ans": "C",
+          "correct": "Whistle and bell only",
+          "diag": ""
+        },
+        {
+          "id": 1069,
+          "ans": "A",
+          "correct": "Whistle and bell only",
+          "diag": ""
+        }
+      ],
+      "status": "same-key",
+      "found": "Same stem and same correct-answer text ('Whistle and bell only') with different distractors. Diagrams: none.",
+      "changed": "No change",
+      "citation": "Shared key; item rule tag(s): Rule 35."
+    },
+    {
+      "ids": [
+        904,
+        1104
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND The Rules state that vessels may depart from the Rules when __________.",
+      "keys": [
+        {
+          "id": 904,
+          "ans": "D",
+          "correct": "necessary to avoid immediate danger",
+          "diag": ""
+        },
+        {
+          "id": 1104,
+          "ans": "D",
+          "correct": "necessary to avoid immediate danger",
+          "diag": ""
+        }
+      ],
+      "status": "same-key",
+      "found": "Same stem and same correct-answer text ('necessary to avoid immediate danger') with different distractors. Diagrams: none.",
+      "changed": "No change",
+      "citation": "Shared key; item rule tag(s): (untagged)."
+    },
+    {
+      "ids": [
+        910,
+        1024
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND What is the minimum sound signaling equipment required aboard a vessel 10 meters in length?",
+      "keys": [
+        {
+          "id": 910,
+          "ans": "D",
+          "correct": "Any means of making an efficient sound signal",
+          "diag": ""
+        },
+        {
+          "id": 1024,
+          "ans": "A",
+          "correct": "Any means of making an efficient sound signal",
+          "diag": ""
+        }
+      ],
+      "status": "same-key",
+      "found": "Same stem and same correct-answer text ('Any means of making an efficient sound signal') with different distractors. Diagrams: none.",
+      "changed": "No change",
+      "citation": "Shared key; item rule tag(s): Rule 33."
+    },
+    {
+      "ids": [
+        915,
+        1052
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND Which statement is TRUE concerning fog signals?",
+      "keys": [
+        {
+          "id": 915,
+          "ans": "D",
+          "correct": "A vessel aground may sound a whistle signal.",
+          "diag": ""
+        },
+        {
+          "id": 1052,
+          "ans": "B",
+          "correct": "A vessel aground may sound a whistle signal.",
+          "diag": ""
+        }
+      ],
+      "status": "same-key",
+      "found": "Same stem and same correct-answer text ('A vessel aground may sound a whistle signal.') with different distractors. Diagrams: none.",
+      "changed": "No change",
+      "citation": "Shared key; item rule tag(s): Rule 35."
+    },
+    {
+      "ids": [
+        917,
+        1025
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND Which vessel must have a gong,  or other equipment which will make the sound of a gong?",
+      "keys": [
+        {
+          "id": 917,
+          "ans": "C",
+          "correct": "Any vessel over 100 meters",
+          "diag": ""
+        },
+        {
+          "id": 1025,
+          "ans": "D",
+          "correct": "Any vessel over 100 meters",
+          "diag": ""
+        }
+      ],
+      "status": "same-key",
+      "found": "Same stem and same correct-answer text ('Any vessel over 100 meters') with different distractors. Diagrams: none.",
+      "changed": "No change",
+      "citation": "Shared key; item rule tag(s): (untagged)."
+    },
+    {
+      "ids": [
+        921,
+        1041
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND The stern light shall be positioned such that it will show from dead astern to how many degrees on each side of the stern of the vessel?",
+      "keys": [
+        {
+          "id": 921,
+          "ans": "B",
+          "correct": "67.5°",
+          "diag": ""
+        },
+        {
+          "id": 1041,
+          "ans": "C",
+          "correct": "67.5°",
+          "diag": ""
+        }
+      ],
+      "status": "same-key",
+      "found": "Same stem and same correct-answer text ('67.5°') with different distractors. Diagrams: none.",
+      "changed": "No change",
+      "citation": "Shared key; item rule tag(s): Rule 21."
+    },
+    {
+      "ids": [
+        927,
+        1047
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND Which vessel sounds the same fog signal when underway or at anchor?",
+      "keys": [
+        {
+          "id": 927,
+          "ans": "B",
+          "correct": "A vessel restricted in her ability to maneuver",
+          "diag": ""
+        },
+        {
+          "id": 1047,
+          "ans": "C",
+          "correct": "A vessel restricted in her ability to maneuver",
+          "diag": ""
+        }
+      ],
+      "status": "same-key",
+      "found": "Same stem and same correct-answer text ('A vessel restricted in her ability to maneuver') with different distractors. Diagrams: none.",
+      "changed": "No change",
+      "citation": "Shared key; item rule tag(s): Rule 35."
+    },
+    {
+      "ids": [
+        949,
+        1096,
+        1152,
+        1160
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND While underway in fog, you hear a vessel ahead sound two prolonged blasts on the whistle. You should __________.",
+      "keys": [
+        {
+          "id": 949,
+          "ans": "C",
+          "correct": "sound only fog signals until the other vessel is sighted",
+          "diag": ""
+        },
+        {
+          "id": 1096,
+          "ans": "D",
+          "correct": "sound only fog signals until the other vessel is sighted",
+          "diag": ""
+        },
+        {
+          "id": 1152,
+          "ans": "A",
+          "correct": "sound only fog signals until the other vessel is sighted",
+          "diag": ""
+        },
+        {
+          "id": 1160,
+          "ans": "B",
+          "correct": "sound only fog signals until the other vessel is sighted",
+          "diag": ""
+        }
+      ],
+      "status": "same-key",
+      "found": "Same stem and same correct-answer text ('sound only fog signals until the other vessel is sighted') with different distractors. Diagrams: none.",
+      "changed": "No change",
+      "citation": "Shared key; item rule tag(s): Rule 35."
+    },
+    {
+      "ids": [
+        952,
+        1157,
+        1159
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND A vessel using a traffic separation scheme shall __________.",
+      "keys": [
+        {
+          "id": 952,
+          "ans": "C",
+          "correct": "avoid anchoring in areas near the termination of the scheme",
+          "diag": ""
+        },
+        {
+          "id": 1157,
+          "ans": "A",
+          "correct": "avoid anchoring in areas near the termination of the scheme",
+          "diag": ""
+        },
+        {
+          "id": 1159,
+          "ans": "C",
+          "correct": "avoid anchoring in areas near the termination of the scheme",
+          "diag": ""
+        }
+      ],
+      "status": "same-key",
+      "found": "Same stem and same correct-answer text ('avoid anchoring in areas near the termination of the scheme') with different distractors. Diagrams: none.",
+      "changed": "No change",
+      "citation": "Shared key; item rule tag(s): Rule 10."
+    },
+    {
+      "ids": [
+        961,
+        1048
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND Which vessel would sound a fog  signal consisting of the ringing of a bell for 5 seconds?",
+      "keys": [
+        {
+          "id": 961,
+          "ans": "C",
+          "correct": "A sailing vessel, at anchor",
+          "diag": ""
+        },
+        {
+          "id": 1048,
+          "ans": "C",
+          "correct": "A sailing vessel, at anchor",
+          "diag": ""
+        }
+      ],
+      "status": "same-key",
+      "found": "Same stem and same correct-answer text ('A sailing vessel, at anchor') with different distractors. Diagrams: none.",
+      "changed": "No change",
+      "citation": "Shared key; item rule tag(s): Rule 35."
+    },
+    {
+      "ids": [
+        1084,
+        1094
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND  Which statement is TRUE, according to the Rules?",
+      "keys": [
+        {
+          "id": 1084,
+          "ans": "B",
+          "correct": "A vessel engaged in fishing while underway shall, so far as possible, keep out of the way of a vessel restricted in her ability to maneuver.",
+          "diag": ""
+        },
+        {
+          "id": 1094,
+          "ans": "C",
+          "correct": "A vessel engaged in fishing while underway shall, so far as possible, keep out of the way of a vessel restricted in her ability to maneuver.",
+          "diag": ""
+        }
+      ],
+      "status": "same-key",
+      "found": "Same stem and same correct-answer text ('A vessel engaged in fishing while underway shall, so far as possible, keep out of the way of a vessel restricted in her ability to maneuver.') with different distractors. Diagrams: none.",
+      "changed": "No change",
+      "citation": "Shared key; item rule tag(s): Rule 18."
+    },
+    {
+      "ids": [
+        1092,
+        1095,
+        1150
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND You are approaching a narrow channel.  Another vessel in the channel can only be navigated safely in that channel.  You should __________.",
+      "keys": [
+        {
+          "id": 1092,
+          "ans": "A",
+          "correct": "not cross the channel if you might impede the other vessel",
+          "diag": ""
+        },
+        {
+          "id": 1095,
+          "ans": "C",
+          "correct": "not cross the channel if you might impede the other vessel",
+          "diag": ""
+        },
+        {
+          "id": 1150,
+          "ans": "B",
+          "correct": "not cross the channel if you might impede the other vessel",
+          "diag": ""
+        }
+      ],
+      "status": "same-key",
+      "found": "Same stem and same correct-answer text ('not cross the channel if you might impede the other vessel') with different distractors. Diagrams: none.",
+      "changed": "No change",
+      "citation": "Shared key; item rule tag(s): Rule 34."
+    },
+    {
+      "ids": [
+        1155,
+        1166
+      ],
+      "stem": "BOTH INTERNATIONAL & INLAND In a traffic separation scheme, when joining a traffic lane from the side, a vessel shall do so __________.",
+      "keys": [
+        {
+          "id": 1155,
+          "ans": "C",
+          "correct": "at as small an angle as possible",
+          "diag": ""
+        },
+        {
+          "id": 1166,
+          "ans": "A",
+          "correct": "at as small an angle as possible",
+          "diag": ""
+        }
+      ],
+      "status": "same-key",
+      "found": "Same stem and same correct-answer text ('at as small an angle as possible') with different distractors. Diagrams: none.",
+      "changed": "No change",
+      "citation": "Shared key; item rule tag(s): Rule 10."
+    },
+    {
+      "ids": [
+        1174,
+        1252
+      ],
+      "stem": "INTERNATIONAL ONLY The International Rules of the Road apply __________.",
+      "keys": [
+        {
+          "id": 1174,
+          "ans": "D",
+          "correct": "upon the high seas and connecting waters navigable by seagoing vessels",
+          "diag": ""
+        },
+        {
+          "id": 1252,
+          "ans": "D",
+          "correct": "upon the high seas and connecting waters navigable by seagoing vessels",
+          "diag": ""
+        }
+      ],
+      "status": "same-key",
+      "found": "Same stem and same correct-answer text ('upon the high seas and connecting waters navigable by seagoing vessels') with different distractors. Diagrams: none.",
+      "changed": "No change",
+      "citation": "Shared key; item rule tag(s): (untagged)."
+    },
+    {
+      "ids": [
+        1178,
+        1251
+      ],
+      "stem": "INTERNATIONAL ONLY A vessel displaying three red lights in a vertical line is __________.",
+      "keys": [
+        {
+          "id": 1178,
+          "ans": "D",
+          "correct": "constrained by her draft",
+          "diag": ""
+        },
+        {
+          "id": 1251,
+          "ans": "D",
+          "correct": "constrained by her draft",
+          "diag": ""
+        }
+      ],
+      "status": "same-key",
+      "found": "Same stem and same correct-answer text ('constrained by her draft') with different distractors. Diagrams: none.",
+      "changed": "No change",
+      "citation": "Shared key; item rule tag(s): Rule 27."
+    },
+    {
+      "ids": [
+        1187,
+        1197
+      ],
+      "stem": "INTERNATIONAL ONLY A vessel not under command sounds the same fog signal as a vessel __________.",
+      "keys": [
+        {
+          "id": 1187,
+          "ans": "D",
+          "correct": "All of the above",
+          "diag": ""
+        },
+        {
+          "id": 1197,
+          "ans": "D",
+          "correct": "All of the above",
+          "diag": ""
+        }
+      ],
+      "status": "same-key",
+      "found": "Same stem and same correct-answer text ('All of the above') with different distractors. Diagrams: none.",
+      "changed": "No change",
+      "citation": "Shared key; item rule tag(s): Rule 35."
+    },
+    {
+      "ids": [
+        1207,
+        1233
+      ],
+      "stem": "INTERNATIONAL ONLY You intend to overtake a vessel in a narrow channel, and you intend to pass along the vessel's port side.  How should you signal your intention?",
+      "keys": [
+        {
+          "id": 1207,
+          "ans": "D",
+          "correct": "Two prolonged followed by two short blasts",
+          "diag": ""
+        },
+        {
+          "id": 1233,
+          "ans": "B",
+          "correct": "Two prolonged followed by two short blasts",
+          "diag": ""
+        }
+      ],
+      "status": "same-key",
+      "found": "Same stem and same correct-answer text ('Two prolonged followed by two short blasts') with different distractors. Diagrams: none.",
+      "changed": "No change",
+      "citation": "Shared key; item rule tag(s): Rule 34."
+    },
+    {
+      "ids": [
+        1221,
+        1236
+      ],
+      "stem": "INTERNATIONAL ONLY Vessel \"A\" is overtaking vessel \"B\" on open waters as shown and will pass without changing course.  Vessel \"A\" __________.",
+      "keys": [
+        {
+          "id": 1221,
+          "ans": "D",
+          "correct": "need not sound any whistle signals",
+          "diag": "DIAGRAM 17"
+        },
+        {
+          "id": 1236,
+          "ans": "A",
+          "correct": "need not sound any whistle signals",
+          "diag": "DIAGRAM 17"
+        }
+      ],
+      "status": "same-key",
+      "found": "Same stem and same correct-answer text ('need not sound any whistle signals') with different distractors. Diagrams: DIAGRAM 17.",
+      "changed": "No change",
+      "citation": "Shared key; item rule tag(s): Rule 34."
+    },
+    {
+      "ids": [
+        1247,
+        1264,
+        1266
+      ],
+      "stem": "INTERNATIONAL ONLY A light used to signal passing intentions must be an __________.",
+      "keys": [
+        {
+          "id": 1247,
+          "ans": "D",
+          "correct": "all-round white light only",
+          "diag": ""
+        },
+        {
+          "id": 1264,
+          "ans": "B",
+          "correct": "all-round white light only",
+          "diag": ""
+        },
+        {
+          "id": 1266,
+          "ans": "C",
+          "correct": "all-round white light only",
+          "diag": ""
+        }
+      ],
+      "status": "same-key",
+      "found": "Same stem and same correct-answer text ('all-round white light only') with different distractors. Diagrams: none.",
+      "changed": "No change",
+      "citation": "Shared key; item rule tag(s): Rule 23."
+    },
+    {
+      "ids": [
+        1265,
+        1267,
+        1269
+      ],
+      "stem": "INTERNATIONAL ONLY  Which statement is TRUE, according to the Rules?",
+      "keys": [
+        {
+          "id": 1265,
+          "ans": "A",
+          "correct": "A vessel engaged in fishing while underway shall, so far as possible, keep out of the way of a vessel restricted in her ability to maneuver.",
+          "diag": ""
+        },
+        {
+          "id": 1267,
+          "ans": "B",
+          "correct": "A vessel engaged in fishing while underway shall, so far as possible, keep out of the way of a vessel restricted in her ability to maneuver.",
+          "diag": ""
+        },
+        {
+          "id": 1269,
+          "ans": "D",
+          "correct": "A vessel engaged in fishing while underway shall, so far as possible, keep out of the way of a vessel restricted in her ability to maneuver.",
+          "diag": ""
+        }
+      ],
+      "status": "same-key",
+      "found": "Same stem and same correct-answer text ('A vessel engaged in fishing while underway shall, so far as possible, keep out of the way of a vessel restricted in her ability to maneuver.') with different distractors. Diagrams: none.",
+      "changed": "No change",
+      "citation": "Shared key; item rule tag(s): Rule 18."
+    }
+  ]
+}
